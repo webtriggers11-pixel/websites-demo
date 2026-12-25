@@ -7,30 +7,39 @@
   <meta id="meta-desc" name="description" content="Visit Amar Home Decor on Manpada Road, Dombivli East for custom sofas, cushion covers, sofa cleaning, curtains, bamboo blinds, wallpapers, mattresses, UV marble sheets & flooring." />
   <meta name="robots" content="index, follow" />
 
-  <!-- Rozha One and Mukta both include Devanagari, so Marathi and Hindi match the English -->
+  <!-- Google Fonts: Plus Jakarta Sans & Inter & Noto Sans Devanagari -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    // Colour names are kept from the first version: navy = teal, linen = pale tints, mustard = coral
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            navy: { DEFAULT: '#0E4A50', light: '#15626A', dark: '#08343A', muted: '#2B6A70' },
-            linen: { DEFAULT: '#F3F7F6', warm: '#E6EFED', deep: '#CBDAD7' },
-            mustard: { DEFAULT: '#FF8A65', dark: '#B93F1B', light: '#FFA183' },
-            blush: '#FBD9CC'
+            navy: {
+              DEFAULT: '#162B49',
+              light: '#1E3A5F',
+              dark: '#0F1E33',
+              muted: '#2C4A73'
+            },
+            linen: {
+              DEFAULT: '#FAF8F5',
+              warm: '#F3EFEA',
+              deep: '#E8E1D7'
+            },
+            mustard: {
+              DEFAULT: '#D99B26',
+              dark: '#B87F16',
+              light: '#F5E6C4'
+            }
           },
           fontFamily: {
-            sans: ['Mukta', 'Noto Sans Devanagari', 'sans-serif'],
-            display: ['"Rozha One"', 'Noto Serif Devanagari', 'Georgia', 'serif']
-          },
-          fontSize: { xs: ['0.875rem', '1.3rem'], sm: ['1rem', '1.55rem'] },
-          borderRadius: { lg: '3px', xl: '4px', '2xl': '4px', '3xl': '4px' }
+            sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Noto Sans Devanagari', 'sans-serif'],
+          }
         }
       }
     }
@@ -66,120 +75,273 @@
   </script>
 
   <style>
-    .font-display { font-weight: 400 !important; letter-spacing: 0; text-wrap: balance; }
-    .navy-weave { background-color: #0E4A50; }
-    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-      outline: 3px solid #FF8A65; outline-offset: 2px;
+    /* Subtle Woven Fabric & Linen Texture */
+    .fabric-texture {
+      background-color: #FAF8F5;
+      background-image:
+        linear-gradient(90deg, rgba(22, 43, 73, 0.025) 1px, transparent 1px),
+        linear-gradient(rgba(22, 43, 73, 0.025) 1px, transparent 1px);
+      background-size: 14px 14px;
     }
-    .photo { display: block; width: 100%; height: 100%; object-fit: cover; background: #CBDAD7; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .6rem 1.4rem; border-radius: 4px; font-weight: 700; font-size: 1.0625rem; line-height: 1.2; text-align: center; transition: background-color .15s; }
-    .btn-main { background: #FF8A65; color: #08343A; } .btn-main:hover { background: #FFA183; }
-    .btn-dark { background: #0E4A50; color: #fff; } .btn-dark:hover { background: #15626A; }
-    .btn-line { box-shadow: inset 0 0 0 2px currentColor; } .btn-line:hover { background: rgba(255,255,255,.12); }
-    .link { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: #FF8A65; }
-    .link:hover { text-decoration-color: currentColor; }
-    .nav-link { font-size: 1.0625rem; font-weight: 600; color: #08343A; padding: .5rem 0; border-bottom: 3px solid transparent; }
-    .nav-link:hover, .nav-link.on { border-color: #FF8A65; }
-    .lang-btn { padding: .2rem .5rem; } .lang-btn.on { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: #FF8A65; }
-
-    /* Swatches cut with pinking shears, like the ones in a fabric shop */
-    .swatch { height: 190px; background-size: cover; background-position: center;
-      -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - 7px) no-repeat, conic-gradient(from -45deg at bottom, #000 90deg, transparent 0) bottom / 14px 7.5px repeat-x;
-      mask: linear-gradient(#000 0 0) top / 100% calc(100% - 7px) no-repeat, conic-gradient(from -45deg at bottom, #000 90deg, transparent 0) bottom / 14px 7.5px repeat-x; }
-    .weave { background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.13) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(255,255,255,.2) 0 1px, transparent 1px 3px); background-size: auto; }
+    .navy-weave {
+      background-color: #162B49;
+      background-image:
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.025) 0px, rgba(255,255,255,0.025) 2px, transparent 2px, transparent 8px),
+        repeating-linear-gradient(-45deg, rgba(217,155,38,0.035) 0px, rgba(217,155,38,0.035) 2px, transparent 2px, transparent 8px);
+    }
+    .stitched-border {
+      border: 1.5px dashed rgba(217, 155, 38, 0.65);
+    }
+    .stitched-card {
+      position: relative;
+    }
+    .stitched-card::after {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border: 1px dashed rgba(22, 43, 73, 0.14);
+      border-radius: 0.75rem;
+      pointer-events: none;
+    }
+    h1, h2, h3 { text-wrap: balance; }
+    h1 { letter-spacing: -0.025em; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #D99B26; outline-offset: 2px; }
+    .photo { overflow: hidden; border-radius: 1rem; background: #E8E1D7; position: relative; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+    .group:hover .photo img { transform: scale(1.04); }
+    .photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem .9rem .7rem; color: #fff; font-weight: 600; font-size: .85rem; line-height: 1.3; background: linear-gradient(transparent, rgba(15,30,51,.85)); }
+    /* Swatch textures */
+    .weave { background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.13) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(255,255,255,.2) 0 1px, transparent 1px 3px); }
     .velvet { background-image: linear-gradient(105deg, rgba(0,0,0,.28), rgba(255,255,255,.2) 35%, rgba(0,0,0,.18) 60%, rgba(255,255,255,.12)); }
-    .folds { background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.26) 0, rgba(255,255,255,.2) 16px, rgba(0,0,0,.05) 28px, rgba(0,0,0,.26) 38px); background-size: auto; }
-    .slats { background-image: repeating-linear-gradient(0deg, rgba(60,30,0,.45) 0 1px, rgba(255,255,255,.18) 2px 4px, transparent 5px 8px), repeating-linear-gradient(90deg, transparent 0 58px, rgba(60,30,0,.5) 58px 60px); background-size: auto; }
+    .folds { background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.26) 0, rgba(255,255,255,.2) 16px, rgba(0,0,0,.05) 28px, rgba(0,0,0,.26) 38px); }
+    .slats { background-image: repeating-linear-gradient(0deg, rgba(60,30,0,.45) 0 1px, rgba(255,255,255,.18) 2px 4px, transparent 5px 8px), repeating-linear-gradient(90deg, transparent 0 58px, rgba(60,30,0,.5) 58px 60px); }
     .leaves { background-image: radial-gradient(ellipse 7px 17px at 30% 35%, rgba(255,255,255,.35) 98%, transparent), radial-gradient(ellipse 17px 7px at 70% 75%, rgba(0,40,20,.25) 98%, transparent); background-size: 52px 52px; }
     .marble { background-image: linear-gradient(118deg, transparent 38%, rgba(70,85,95,.4) 39%, transparent 41%), linear-gradient(104deg, transparent 60%, rgba(70,85,95,.25) 61.5%, transparent 64%), linear-gradient(140deg, transparent 20%, rgba(70,85,95,.18) 21%, transparent 24%); }
+    .damask { background-image: url(images/damask.jpg); background-size: cover; background-blend-mode: luminosity; }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+    /* Custom scrollbar for horizontal pill bar */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
   </style>
 </head>
-<body class="bg-white font-sans text-[17px] leading-relaxed text-navy-dark antialiased pb-20 md:pb-0 selection:bg-mustard">
+<body class="fabric-texture text-slate-800 antialiased pb-24 md:pb-0 selection:bg-mustard selection:text-navy-dark">
 
-  <!-- ADDRESS LINE -->
-  <div class="bg-navy-dark text-white text-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 flex items-center justify-between gap-3">
-      <p><span class="hidden sm:inline">Manpada Road, opposite Kasturi Plaza, Dombivli East. </span>Open daily, 9 am to 9 pm</p>
-      <div class="flex shrink-0" role="group" aria-label="Language">
-        <button onclick="setLanguage('en')" id="lang-en" class="lang-btn">English</button>
-        <button onclick="setLanguage('mr')" id="lang-mr" class="lang-btn" lang="mr">मराठी</button>
-        <button onclick="setLanguage('hi')" id="lang-hi" class="lang-btn" lang="hi">हिंदी</button>
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-navy-dark text-linen text-xs py-2 px-4 border-b border-navy-muted/40">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-mustard font-medium">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Manpada Rd, <span class="hidden sm:inline">Opp. Kasturi Plaza, </span>Dombivli East</span>
+        </span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1 text-slate-200">
+          <svg class="w-3.5 h-3.5 text-mustard" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Daily: 9:00 AM – 9:00 PM
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2 ml-auto">
+        <!-- Language Switcher -->
+        <div class="inline-flex rounded-lg bg-navy-light p-0.5 border border-white/10" role="group" aria-label="Language Switcher">
+          <button onclick="setLanguage('en')" id="lang-en" class="lang-btn px-2 py-0.5 rounded-md text-xs font-semibold bg-mustard text-navy-dark transition">EN</button>
+          <button onclick="setLanguage('mr')" id="lang-mr" class="lang-btn px-2 py-0.5 rounded-md text-xs font-semibold text-slate-200 hover:text-white transition">मराठी</button>
+          <button onclick="setLanguage('hi')" id="lang-hi" class="lang-btn px-2 py-0.5 rounded-md text-xs font-semibold text-slate-200 hover:text-white transition">हिंदी</button>
+        </div>
+
       </div>
     </div>
   </div>
 
-  <!-- HEADER -->
-  <header class="sticky top-0 z-40 bg-white border-b border-linen-deep">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
-      <a href="#home" onclick="navigateTo('home'); return false;" class="font-display text-[26px] sm:text-3xl leading-none text-navy whitespace-nowrap">Amar Home Decor</a>
-      <nav class="hidden xl:flex items-center gap-6 whitespace-nowrap" aria-label="Main">
-        <button onclick="navigateTo('sofas')" data-nav="sofas" class="nav-link" data-i18n="nav_sofas"></button>
-        <button onclick="navigateTo('curtains')" data-nav="curtains" class="nav-link" data-i18n="nav_curtains"></button>
-        <button onclick="navigateTo('wallpaper')" data-nav="wallpaper" class="nav-link" data-i18n="nav_wallpaper"></button>
-        <button onclick="navigateTo('mattresses')" data-nav="mattresses" class="nav-link" data-i18n="nav_mattresses"></button>
-        <button onclick="navigateTo('interiors')" data-nav="interiors" class="nav-link" data-i18n="nav_interiors"></button>
-        <button onclick="navigateTo('gallery')" data-nav="gallery" class="nav-link" data-i18n="nav_gallery"></button>
-        <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link" data-i18n="nav_contact"></button>
+  <!-- MAIN STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-linen/95 backdrop-blur-md border-b border-linen-deep shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl navy-weave flex items-center justify-center shadow-md border border-mustard/50 shrink-0">
+          <!-- Fabric / Curtain Emblem SVG -->
+          <svg class="w-6 h-6 text-mustard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 4h18M5 4v14c0 1.5 2 2 3 0V4m8 0v14c0 1.5 2 2 3 0V4M8 10c2 1 6 1 8 0" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-lg sm:text-xl text-navy tracking-tight block leading-none whitespace-nowrap">
+            Amar Home Decor
+          </span>
+          <span class="hidden sm:block text-xs font-medium text-slate-600 mt-1 whitespace-nowrap">
+            Dombivli East • Furnishings & Interiors
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden xl:flex items-center gap-0.5 whitespace-nowrap" aria-label="Main Navigation">
+        <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-navy hover:bg-linen-warm transition" data-i18n="nav_home">Home</button>
+        <button onclick="navigateTo('sofas')" data-nav="sofas" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-linen-warm transition" data-i18n="nav_sofas">Sofas & Covers</button>
+        <button onclick="navigateTo('curtains')" data-nav="curtains" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-linen-warm transition" data-i18n="nav_curtains">Curtains & Blinds</button>
+        <button onclick="navigateTo('wallpaper')" data-nav="wallpaper" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-linen-warm transition" data-i18n="nav_wallpaper">Wallpaper</button>
+        <button onclick="navigateTo('mattresses')" data-nav="mattresses" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-linen-warm transition" data-i18n="nav_mattresses">Mattresses</button>
+        <button onclick="navigateTo('interiors')" data-nav="interiors" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-linen-warm transition" data-i18n="nav_interiors">Home Interiors</button>
+        <button onclick="navigateTo('gallery')" data-nav="gallery" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-linen-warm transition" data-i18n="nav_gallery">Gallery</button>
+        <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link px-2.5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-linen-warm transition" data-i18n="nav_contact">Contact</button>
       </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
       <div class="flex items-center gap-2">
-        <button onclick="navigateTo('quote')" class="btn btn-main !hidden sm:!inline-flex whitespace-nowrap" data-i18n="cta_quote"></button>
-        <button onclick="toggleMobileMenu()" id="menu-btn" aria-expanded="false" aria-controls="mobile-drawer" class="xl:hidden btn btn-line text-navy">Menu</button>
+        <a href="tel:+919819141144" class="hidden min-[1500px]:inline-flex whitespace-nowrap items-center gap-1.5 text-sm font-bold text-navy px-3 py-2 rounded-xl border border-navy/20 hover:bg-linen-warm transition">
+          <svg class="w-4 h-4 text-mustard-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          +91 98191 41144
+        </a>
+        <button onclick="navigateTo('quote')" class="bg-mustard hover:bg-[#E5AC3F] text-navy-dark font-bold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-xl shadow-sm transition hidden sm:flex items-center gap-1.5 whitespace-nowrap">
+          <span data-i18n="cta_quote">Get a Quote</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <button onclick="toggleMobileMenu()" aria-label="Open Navigation Menu" class="xl:hidden p-2.5 rounded-xl bg-linen-warm text-navy border border-linen-deep hover:bg-linen-deep transition">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
       </div>
     </div>
-    <nav id="mobile-drawer" class="hidden xl:hidden border-t border-linen-deep bg-white px-4 sm:px-6 pb-4 max-h-[75vh] overflow-y-auto" aria-label="Menu">
-      <button onclick="navigateTo('home')" class="block w-full text-left font-display text-2xl text-navy py-2.5 border-b border-linen-deep" data-i18n="nav_home"></button>
-      <button onclick="navigateTo('sofas')" class="block w-full text-left font-display text-2xl text-navy py-2.5 border-b border-linen-deep" data-i18n="nav_sofas"></button>
-      <button onclick="navigateTo('curtains')" class="block w-full text-left font-display text-2xl text-navy py-2.5 border-b border-linen-deep" data-i18n="nav_curtains"></button>
-      <button onclick="navigateTo('wallpaper')" class="block w-full text-left font-display text-2xl text-navy py-2.5 border-b border-linen-deep" data-i18n="nav_wallpaper"></button>
-      <button onclick="navigateTo('mattresses')" class="block w-full text-left font-display text-2xl text-navy py-2.5 border-b border-linen-deep" data-i18n="nav_mattresses"></button>
-      <button onclick="navigateTo('interiors')" class="block w-full text-left font-display text-2xl text-navy py-2.5 border-b border-linen-deep" data-i18n="nav_interiors"></button>
-      <button onclick="navigateTo('gallery')" class="block w-full text-left font-display text-2xl text-navy py-2.5 border-b border-linen-deep" data-i18n="nav_gallery"></button>
-      <button onclick="navigateTo('contact')" class="block w-full text-left font-display text-2xl text-navy py-2.5" data-i18n="nav_contact"></button>
-    </nav>
+
+    <!-- Mobile Quick Horizontal Pill Navigation -->
+    <div class="xl:hidden border-t border-linen-deep/70 bg-linen px-3 py-2 overflow-x-auto no-scrollbar flex items-center gap-1.5">
+      <button onclick="navigateTo('home')" data-pill="home" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-navy text-white" data-i18n="nav_home"></button>
+      <button onclick="navigateTo('sofas')" data-pill="sofas" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="nav_sofas"></button>
+      <button onclick="navigateTo('curtains')" data-pill="curtains" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="nav_curtains"></button>
+      <button onclick="navigateTo('wallpaper')" data-pill="wallpaper" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="nav_wallpaper"></button>
+      <button onclick="navigateTo('mattresses')" data-pill="mattresses" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="nav_mattresses"></button>
+      <button onclick="navigateTo('interiors')" data-pill="interiors" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="nav_interiors"></button>
+      <button onclick="navigateTo('gallery')" data-pill="gallery" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="nav_gallery"></button>
+      <button onclick="navigateTo('quote')" data-pill="quote" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="cta_quote"></button>
+      <button onclick="navigateTo('contact')" data-pill="contact" class="pill-link shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold bg-linen-warm text-navy" data-i18n="nav_contact"></button>
+    </div>
+
+    <!-- Mobile Full Drawer -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-linen border-b border-linen-deep shadow-xl px-4 py-4 space-y-2">
+      <div class="grid grid-cols-2 gap-2">
+        <button onclick="navigateTo('home'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Home</button>
+        <button onclick="navigateTo('sofas'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Sofas & Covers</button>
+        <button onclick="navigateTo('curtains'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Curtains & Blinds</button>
+        <button onclick="navigateTo('wallpaper'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Wallpaper</button>
+        <button onclick="navigateTo('mattresses'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Mattresses</button>
+        <button onclick="navigateTo('interiors'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Home Interiors</button>
+        <button onclick="navigateTo('gallery'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Gallery</button>
+        <button onclick="navigateTo('quote'); toggleMobileMenu();" class="text-left p-3 rounded-xl bg-mustard/25 border border-mustard font-bold text-navy text-sm">Get a Quote</button>
+        <button onclick="navigateTo('contact'); toggleMobileMenu();" class="col-span-2 text-left p-3 rounded-xl bg-linen-warm font-semibold text-navy text-sm">Contact, Map & Hours</button>
+      </div>
+    </div>
   </header>
 
-  <main id="app-content" class="min-h-[70vh]"></main>
+  <!-- MAIN CONTENT VIEWPORT -->
+  <main id="app-content" class="min-h-[70vh]">
+    <!-- Views are dynamically rendered here for snappy SPA navigation with URL hash sync -->
+  </main>
 
   <!-- FOOTER -->
-  <footer class="bg-navy-dark text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
-      <div class="md:col-span-5">
-        <p class="font-display text-4xl leading-tight">Amar Home Decor</p>
-        <p class="mt-4 max-w-sm">Shop No. 8A, Malhar Palace No. 1 CHS, Manpada Road, opposite Kasturi Plaza, Dombivli East 421201</p>
-        <p class="mt-3">Open every day, 9 am to 9 pm</p>
+  <footer class="navy-weave text-linen border-t-4 border-mustard mt-16">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Column 1: Brand -->
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl bg-mustard text-navy-dark flex items-center justify-center font-display font-extrabold text-xl">A</div>
+          <div>
+            <h3 class="font-display font-bold text-lg text-white">Amar Home Decor</h3>
+            <p class="text-xs text-mustard">Dombivli East, Maharashtra</p>
+          </div>
+        </div>
+        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+          Trusted neighborhood home furnishing and interior shop on Manpada Road, Dombivli East. Custom sofas, curtains, bamboo blinds, wallpapers, mattresses & interior surfaces.
+        </p>
+        <div class="inline-flex items-center gap-2 bg-white/10 px-3 py-2 rounded-xl border border-white/15">
+          <span class="text-mustard font-bold text-sm">★ 4.9 / 5</span>
+          <span class="text-xs text-slate-200">Google Rating (273+ reviews)</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-1">Demo website. Photos are samples and the rating is to be confirmed by the shop.</p>
       </div>
-      <div class="md:col-span-4 grid grid-cols-2 gap-x-6 content-start">
-        <button onclick="navigateTo('sofas')" class="text-left py-1.5 hover:underline">Sofas</button>
-        <button onclick="navigateTo('curtains')" class="text-left py-1.5 hover:underline">Curtains and blinds</button>
-        <button onclick="navigateTo('wallpaper')" class="text-left py-1.5 hover:underline">Wallpaper</button>
-        <button onclick="navigateTo('mattresses')" class="text-left py-1.5 hover:underline">Mattresses</button>
-        <button onclick="navigateTo('interiors')" class="text-left py-1.5 hover:underline">Walls and floors</button>
-        <button onclick="navigateTo('gallery')" class="text-left py-1.5 hover:underline">Room ideas</button>
-        <button onclick="navigateTo('quote')" class="text-left py-1.5 hover:underline">Get a quote</button>
-        <button onclick="navigateTo('contact')" class="text-left py-1.5 hover:underline">Find the shop</button>
+
+      <!-- Column 2: Quick Pages -->
+      <div>
+        <h4 class="font-display font-bold text-white text-base mb-4 border-b border-white/10 pb-2">Products & Services</h4>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li><button onclick="navigateTo('sofas')" class="hover:text-mustard transition">Sofas, Cushion Covers & Sofa Cleaning</button></li>
+          <li><button onclick="navigateTo('curtains')" class="hover:text-mustard transition">Designer Curtains & Bamboo Blinds</button></li>
+          <li><button onclick="navigateTo('wallpaper')" class="hover:text-mustard transition">3D, Textured & Custom Wallpapers</button></li>
+          <li><button onclick="navigateTo('mattresses')" class="hover:text-mustard transition">Orthopedic & Custom Mattresses</button></li>
+          <li><button onclick="navigateTo('interiors')" class="hover:text-mustard transition">UV Marble Sheets, Flooring & Furniture</button></li>
+          <li><button onclick="navigateTo('gallery')" class="hover:text-mustard transition">Gallery</button></li>
+        </ul>
       </div>
-      <div class="md:col-span-3 flex flex-col items-start gap-3">
-        <a href="tel:+919819141144" class="font-display text-3xl whitespace-nowrap hover:underline">98191 41144</a>
-        <a href="https://wa.me/919819141144" target="_blank" rel="noopener" class="link">Message on WhatsApp</a>
-        <a href="https://www.google.com/search?q=Amar+Home+Decor+Manpada+Road+Dombivli+East" target="_blank" rel="noopener" class="link">Find us on Google</a>
+
+      <!-- Column 3: Customer Actions -->
+      <div>
+        <h4 class="font-display font-bold text-white text-base mb-4 border-b border-white/10 pb-2">Customer Tools</h4>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li><button onclick="navigateTo('quote')" class="hover:text-mustard transition font-semibold text-mustard">→ Online Estimate & Quote Builder</button></li>
+          <li><button onclick="navigateTo('quote')" class="hover:text-mustard transition">→ Book a Measurement Visit</button></li>
+          <li><button onclick="navigateTo('contact')" class="hover:text-mustard transition">→ Store Directions & Map</button></li>
+          <li><a href="https://www.google.com/search?q=Amar+Home+Decor+Manpada+Road+Dombivli+East" target="_blank" rel="noopener" class="hover:text-mustard transition">→ Leave a Google Review</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Store Address & Hours -->
+      <div>
+        <h4 class="font-display font-bold text-white text-base mb-4 border-b border-white/10 pb-2">Visit Our Showroom</h4>
+        <p class="text-sm text-slate-200 leading-relaxed mb-3">
+          <strong>Address:</strong><br/>
+          Shop No. 8A, Malhar Palace No. 1 CHS, Manpada Road, opp. Kasturi Plaza, Dombivli East 421201
+        </p>
+        <p class="text-sm text-slate-200 mb-3">
+          <strong>Store Hours:</strong><br/>
+          Daily: 9:00 AM to 9:00 PM
+        </p>
+        <div class="flex flex-col gap-2">
+          <a href="tel:+919819141144" class="inline-flex items-center justify-center gap-2 bg-white text-navy font-bold text-sm py-2.5 px-4 rounded-xl hover:bg-linen transition">
+            Call: +91 98191 41144
+          </a>
+          <a href="https://wa.me/919819141144?text=Hello%20Amar%20Home%20Decor%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20enquire%20about%20home%20furnishings." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-[#25D366] text-navy-dark font-bold text-sm py-2.5 px-4 rounded-xl hover:opacity-95 transition">
+            WhatsApp Us (+91 98191 41144)
+          </a>
+        </div>
       </div>
     </div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 border-t border-white/20 text-xs flex flex-col sm:flex-row justify-between gap-1">
-      <p>© <span id="current-year">2026</span> Amar Home Decor. Room photos on this site are samples.</p>
-      <p>Designed &amp; developed by Maittreya Digital Services</p>
+
+    <!-- Bottom Developer Attribution -->
+    <div class="bg-navy-dark/80 border-t border-white/10 py-4 px-4 text-xs text-slate-300">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+        <p>© <span id="current-year">2026</span> Amar Home Decor, Dombivli East. All rights reserved.</p>
+        <p class="font-medium text-linen">
+          Designed &amp; Developed by <span class="text-mustard font-bold">Maittreya Digital Services</span>
+        </p>
+      </div>
     </div>
   </footer>
 
-  <!-- MOBILE ACTION BAR -->
-  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden grid grid-cols-3 text-white font-bold text-base text-center">
-    <a href="tel:+919819141144" class="bg-navy-dark py-4" data-i18n="sticky_call"></a>
-    <a href="https://wa.me/919819141144?text=Hello%20Amar%20Home%20Decor%2C%20I%20saw%20your%20website." target="_blank" rel="noopener" class="bg-navy py-4" data-i18n="sticky_wa"></a>
-    <button onclick="navigateTo('quote')" class="bg-mustard text-navy-dark py-4" data-i18n="sticky_quote"></button>
+  <!-- STICKY MOBILE BOTTOM ACTION BAR (Calls & WhatsApp Goal) -->
+  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-linen-deep shadow-[0_-4px_20px_rgba(0,0,0,0.08)] px-3 py-2.5">
+    <div class="grid grid-cols-3 gap-2">
+      <a href="tel:+919819141144" class="flex items-center justify-center gap-1.5 bg-navy text-white font-bold text-xs py-3 rounded-xl shadow-sm active:scale-95 transition">
+        <svg class="w-4 h-4 text-mustard" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <span data-i18n="sticky_call">Call Now</span>
+      </a>
+      <a href="https://wa.me/919819141144?text=Hello%20Amar%20Home%20Decor%2C%20I%20would%20like%20to%20enquire%20about%20sofas%2C%20curtains%20or%20home%20interiors." target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 bg-[#25D366] text-navy-dark font-extrabold text-xs py-3 rounded-xl shadow-sm active:scale-95 transition">
+        <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="5.5 5.5 13 13"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span data-i18n="sticky_wa">WhatsApp</span>
+      </a>
+      <button onclick="navigateTo('quote')" class="flex items-center justify-center gap-1 bg-mustard text-navy-dark font-extrabold text-xs py-3 rounded-xl shadow-sm active:scale-95 transition">
+        <span data-i18n="sticky_quote">Get Quote</span>
+      </button>
+    </div>
   </div>
 
-  <div id="toast-box" role="status" class="fixed top-24 right-4 left-4 sm:left-auto z-50 hidden max-w-sm bg-navy-dark text-white px-5 py-4 rounded-xl shadow-xl">
-    <div class="text-sm" id="toast-message"></div>
+  <!-- TOAST MESSAGE BOX (Replaces alert()) -->
+  <div id="toast-box" class="fixed top-20 right-4 z-50 hidden max-w-sm bg-navy text-white px-4 py-3 rounded-2xl shadow-2xl border border-mustard/50 flex items-start gap-3">
+    <div class="w-6 h-6 rounded-full bg-mustard text-navy-dark flex items-center justify-center font-bold shrink-0 mt-0.5">✓</div>
+    <div class="text-xs sm:text-sm" id="toast-message">Action completed.</div>
   </div>
 
   <!-- STORE OWNER ADMIN PANEL MODAL -->
@@ -247,35 +409,35 @@
         interiors: { label: "UV Marble Sheet / Flooring (per sheet/box)", unit: "unit", standard: 2400, premium: 3600, luxury: 5200 }
       },
       catalogue: [
-        { id: "CAT-01", name: "Beige linen weave", category: "Sofas", colour: "Beige", room: "Living Room", code: "AHD-SF-101", swatch: "#D8CBB8", note: "Tough weave for everyday sofas" },
-        { id: "CAT-02", name: "Indigo velvet", category: "Sofas", colour: "Blue", room: "Living Room", code: "AHD-SF-104", swatch: "#1E3A5F", note: "Soft velvet that resists stains" },
-        { id: "CAT-03", name: "Mustard jacquard", category: "Curtains", colour: "Mustard", room: "Living Room", code: "AHD-CT-202", swatch: "#D99B26", note: "Eyelet or pleated" },
-        { id: "CAT-04", name: "Bamboo chik blind", category: "Blinds", colour: "Natural Wood", room: "Balcony", code: "AHD-BL-301", swatch: "#B5895A", note: "Made to your width and drop" },
-        { id: "CAT-05", name: "Sage leaf wallpaper", category: "Wallpaper", colour: "Sage Green", room: "Bedroom", code: "AHD-WP-401", swatch: "#7C9082", note: "Washable" },
-        { id: "CAT-06", name: "Cream damask wallpaper", category: "Wallpaper", colour: "Cream", room: "Living Room", code: "AHD-WP-408", swatch: "#EFE6D5", note: "Raised texture" },
-        { id: "CAT-07", name: "Grey blackout curtain", category: "Curtains", colour: "Grey", room: "Bedroom", code: "AHD-CT-215", swatch: "#64748B", note: "Keeps the morning sun out" },
-        { id: "CAT-08", name: "White marble UV sheet", category: "Interiors", colour: "White", room: "Living Room", code: "AHD-UV-501", swatch: "#F8FAFC", note: "8 x 4 ft wall sheet" }
+        { id: "CAT-01", name: "Woven Linen Textured Sofa Fabric", category: "Sofas", colour: "Beige", room: "Living Room", code: "AHD-SF-101", swatch: "#D8CBB8", note: "Heavy-duty upholstery weave • Sample swatch in store" },
+        { id: "CAT-02", name: "Royal Indigo Velvet Upholstery", category: "Sofas", colour: "Blue", room: "Living Room", code: "AHD-SF-104", swatch: "#1E3A5F", note: "Soft-touch stain-resistant finish • Sample swatch in store" },
+        { id: "CAT-03", name: "Mustard Jacquard Cushion & Drape", category: "Curtains", colour: "Mustard", room: "Living Room", code: "AHD-CT-202", swatch: "#D99B26", note: "Custom eyelet or pleated stitching available" },
+        { id: "CAT-04", name: "Natural Woven Bamboo Chik Blind", category: "Blinds", colour: "Natural Wood", room: "Balcony", code: "AHD-BL-301", swatch: "#B5895A", note: "Custom width & drop for balconies and windows" },
+        { id: "CAT-05", name: "Botanical Textured Vinyl Wallpaper", category: "Wallpaper", colour: "Sage Green", room: "Bedroom", code: "AHD-WP-401", swatch: "#7C9082", note: "Washable surface • Catalog books available for home visit" },
+        { id: "CAT-06", name: "Warm Damask Motif Wall Covering", category: "Wallpaper", colour: "Cream", room: "Living Room", code: "AHD-WP-408", swatch: "#EFE6D5", note: "3D embossed texture • Sample book at Manpada Rd shop" },
+        { id: "CAT-07", name: "Blackout Thermal Bedroom Curtains", category: "Curtains", colour: "Grey", room: "Bedroom", code: "AHD-CT-215", swatch: "#64748B", note: "Blocks harsh sunlight • Custom rods & tracks fitted" },
+        { id: "CAT-08", name: "Glossy Statuario UV Marble Sheet", category: "Interiors", colour: "White", room: "Living Room", code: "AHD-UV-501", swatch: "#F8FAFC", note: "8x4 ft decorative wall panel • Quick installation" }
       ],
       offers: [
         {
           id: "OFF-1",
           tag: "Festive Season",
-          title: "Festive season refresh",
-          desc: "New curtains and matching cushion covers in time for Gudi Padwa, Ganesh Chaturthi or Diwali.",
+          title: "Festive Home Refresh Combo",
+          desc: "Custom curtain stitching + sofa cushion cover sets for Gudi Padwa, Ganesh Chaturthi & Diwali makeovers. Ask in-store for current seasonal bundle terms.",
           active: true
         },
         {
           id: "OFF-2",
           tag: "Wedding Season",
-          title: "Getting the house ready for a wedding",
-          desc: "Sofas, curtains, mattresses and an accent wall, planned together so everything is done before the guests arrive.",
+          title: "Wedding Home Makeover Package",
+          desc: "Complete living room & bedroom furnishing consultation including sofas, drapes, mattresses, and accent wallpapers. Ask us for package details.",
           active: true
         },
         {
           id: "OFF-3",
           tag: "New Home Possession",
-          title: "Just got the keys?",
-          desc: "Curtains, balcony blinds, mattresses and a TV wall for a new 1, 2 or 3 BHK in Dombivli or Kalyan.",
+          title: "New Flat Furnishing Package (1BHK / 2BHK / 3BHK)",
+          desc: "Coordinated curtains, tracks, balcony bamboo blinds, mattresses, and TV unit UV marble paneling for new homes in Dombivli & Kalyan.",
           active: true
         }
       ],
@@ -296,10 +458,10 @@
       ]
     };
 
-    let appState = JSON.parse(localStorage.getItem('amar_home_decor_state_v2')) || defaultState;
+    let appState = JSON.parse(localStorage.getItem('amar_home_decor_state_v3')) || defaultState;
 
     function saveState() {
-      localStorage.setItem('amar_home_decor_state_v2', JSON.stringify(appState));
+      localStorage.setItem('amar_home_decor_state_v3', JSON.stringify(appState));
     }
 
     // =========================================================================
@@ -323,7 +485,7 @@
         hero_title: "Sofas, Curtains, Wallpapers & Home Interiors in Dombivli East",
         hero_sub: "Visit Amar Home Decor opposite Kasturi Plaza for custom-made sofas, cushion covers, sofa cleaning, designer curtains, bamboo blinds, wallpapers, orthopedic mattresses, and UV marble interiors.",
         hero_cta_wa: "Chat on WhatsApp",
-        hero_cta_quote: "Calculate Estimate & Book Visit",
+        hero_cta_quote: "Get Estimate & Book Visit",
         sec_services: "Complete Home Furnishing & Interior Solutions",
         sec_catalogue: "Interactive Fabric & Wallpaper Catalogue",
         sec_offers: "Seasonal & New Home Packages"
@@ -374,74 +536,23 @@
       }
     };
 
-    // Wording for the redesigned pages
-    const COPY = {
-      "en": {
-        "nav_sofas": "Sofas",
-        "nav_curtains": "Curtains & blinds",
-        "nav_interiors": "Walls & floors",
-        "nav_gallery": "Room ideas",
-        "cta_quote": "Get a quote",
-        "sticky_call": "Call",
-        "sticky_quote": "Get a quote",
-        "hero_title": "Curtains, sofas and wallpaper, made to fit your home",
-        "hero_sub": "We're the furnishing shop opposite Kasturi Plaza in Dombivli East. Come and feel the fabrics, or call us home to measure.",
-        "hero_cta_wa": "Ask on WhatsApp",
-        "hero_cta_quote": "Get a quote",
-        "sec_services": "What we make and fit",
-        "sec_catalogue": "A few samples from the shelf",
-        "cat_sub": "Colours look different on a screen. Pick a few you like, then see the real cloth at the shop.",
-        "sec_offers": "Doing more than one room?",
-        "sec_visit": "Don't measure it yourself. We'll come and do it.",
-        "visit_sub": "We come to homes in Dombivli and Kalyan with fabric swatches and wallpaper books, so you can hold them against your own walls and floor.",
-        "visit_cta": "Book a home visit"
-      },
-      "mr": {
-        "nav_sofas": "सोफा",
-        "nav_mattresses": "गाद्या",
-        "nav_interiors": "भिंती आणि फ्लोअरिंग",
-        "nav_gallery": "रूम आयडिया",
-        "hero_title": "पडदे, सोफा आणि वॉलपेपर, तुमच्या घराच्या मापाचे",
-        "hero_sub": "डोंबिवली पूर्वेला कस्तुरी प्लाझासमोर आमचं दुकान आहे. कापड हातात घेऊन बघा, किंवा माप घ्यायला आम्हाला घरी बोलवा.",
-        "hero_cta_wa": "व्हॉट्सॲपवर विचारा",
-        "hero_cta_quote": "कोटेशन मिळवा",
-        "sec_services": "आम्ही काय बनवतो",
-        "sec_catalogue": "दुकानातले काही नमुने",
-        "cat_sub": "स्क्रीनवर रंग वेगळे दिसतात. आवडलेले निवडा आणि खरं कापड दुकानात येऊन बघा.",
-        "sec_offers": "एकापेक्षा जास्त खोल्या करताय?",
-        "sec_visit": "माप तुम्ही घेऊ नका. आम्ही घरी येऊन घेतो.",
-        "visit_sub": "डोंबिवली आणि कल्याणमध्ये आम्ही कापडाचे नमुने आणि वॉलपेपरची पुस्तकं घेऊन घरी येतो.",
-        "visit_cta": "घरी भेट ठरवा"
-      },
-      "hi": {
-        "nav_sofas": "सोफ़ा",
-        "nav_mattresses": "गद्दे",
-        "nav_interiors": "दीवारें और फ़र्श",
-        "nav_gallery": "रूम आइडिया",
-        "hero_title": "पर्दे, सोफ़ा और वॉलपेपर, आपके घर के नाप के",
-        "hero_sub": "डोंबिवली ईस्ट में कस्तूरी प्लाज़ा के सामने हमारी दुकान है। कपड़ा हाथ में लेकर देखिए, या नाप के लिए हमें घर बुलाइए।",
-        "hero_cta_wa": "व्हाट्सएप पर पूछें",
-        "hero_cta_quote": "कोटेशन लें",
-        "sec_services": "हम क्या बनाते हैं",
-        "sec_catalogue": "दुकान के कुछ सैंपल",
-        "cat_sub": "स्क्रीन पर रंग अलग दिखते हैं। जो पसंद आएं चुनिए, फिर असली कपड़ा दुकान पर देखिए।",
-        "sec_offers": "एक से ज़्यादा कमरे करवा रहे हैं?",
-        "sec_visit": "नाप आप मत लीजिए। हम घर आकर ले लेंगे।",
-        "visit_sub": "डोंबिवली और कल्याण में हम कपड़े के सैंपल और वॉलपेपर की किताबें लेकर घर आते हैं।",
-        "visit_cta": "घर पर विज़िट बुक करें"
-      }
-    };
-    Object.keys(COPY).forEach(l => Object.assign(I18N[l], COPY[l]));
-
     function t(key) {
       return (I18N[appState.lang] && I18N[appState.lang][key]) || I18N.en[key] || key;
     }
 
     function setLanguage(lang) {
       appState.lang = lang;
-      saveState();
       document.documentElement.lang = lang;
-      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('on', b.id === `lang-${lang}`));
+      saveState();
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('bg-mustard', 'text-navy-dark');
+        btn.classList.add('text-slate-200');
+      });
+      const activeBtn = document.getElementById(`lang-${lang}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-mustard', 'text-navy-dark');
+        activeBtn.classList.remove('text-slate-200');
+      }
       applyStaticTranslations();
       renderPage(appState.currentPage);
     }
@@ -482,8 +593,8 @@
         desc: "Upgrade walls and floors with UV marble sheets, PVC/wooden flooring, wall paneling, and custom furniture in Dombivli East."
       },
       gallery: {
-        title: "Room Ideas for Sofas, Curtains & Wallpaper | Amar Home Decor Dombivli East",
-        desc: "Ideas for sofas, curtains, blinds, wallpaper and bedrooms from Amar Home Decor, Manpada Road, Dombivli East."
+        title: "Gallery | Sofas, Curtains & Wallpaper Ideas | Amar Home Decor Dombivli East",
+        desc: "Browse sofas, curtains, blinds, wallpapers, and home interior projects across Dombivli East and Kalyan."
       },
       quote: {
         title: "Get Online Quote & Book Measurement Visit | Amar Home Decor Dombivli East",
@@ -509,86 +620,154 @@
       const metaDesc = document.getElementById('meta-desc');
       if (metaDesc) metaDesc.setAttribute('content', PAGE_SEO[pageId].desc);
 
-      document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('on', b.dataset.nav === pageId));
-      toggleMobileMenu(false);
+      // Update Nav Active States
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        if (btn.getAttribute('data-nav') === pageId) {
+          btn.classList.add('bg-navy', 'text-white');
+          btn.classList.remove('text-slate-700', 'text-navy');
+        } else {
+          btn.classList.remove('bg-navy', 'text-white');
+          btn.classList.add('text-slate-700');
+        }
+      });
+
+      document.querySelectorAll('.pill-link').forEach(btn => {
+        if (btn.getAttribute('data-pill') === pageId) {
+          btn.classList.add('bg-navy', 'text-white');
+          btn.classList.remove('bg-linen-warm', 'text-navy');
+        } else {
+          btn.classList.remove('bg-navy', 'text-white');
+          btn.classList.add('bg-linen-warm', 'text-navy');
+        }
+      });
+
       const cats = { sofas: 'Sofas', curtains: 'Curtains', wallpaper: 'Wallpaper', interiors: 'Interiors' };
       catFilter = { category: cats[pageId] || 'All', colour: 'All', room: 'All' };
-
       renderPage(pageId);
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
 
-    function toggleMobileMenu(open) {
+    function toggleMobileMenu() {
       const drawer = document.getElementById('mobile-drawer');
-      const show = open === undefined ? drawer.classList.contains('hidden') : open;
-      drawer.classList.toggle('hidden', !show);
-      const btn = document.getElementById('menu-btn');
-      btn.setAttribute('aria-expanded', show);
-      btn.textContent = show ? 'Close' : 'Menu';
+      const openIcon = document.getElementById('menu-icon-open');
+      const closeIcon = document.getElementById('menu-icon-close');
+      drawer.classList.toggle('hidden');
+      openIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
     }
 
     // =========================================================================
-    // 4. SHARED UI COMPONENTS
-    // To use the shop's own photos, replace the files in /images and keep the names.
+    // 4. SHARED UI COMPONENTS (Photo Placeholders, Swatch Catalogue, etc.)
     // =========================================================================
-    const wa = msg => `https://wa.me/${STORE_CONFIG.phoneRaw}?text=${encodeURIComponent(msg)}`;
-    const DRAWN = { slats: '#C79A63', marble: '#F4F6F7' }; // no good sample photo for these, so they are drawn
-    const photo = (name, alt, cls = '') => DRAWN[name]
-      ? `<div role="img" aria-label="${alt}" class="photo ${name} border border-linen-deep" style="background-color:${DRAWN[name]}"></div>`
-      : `<img src="images/${name}.jpg" alt="${alt}" class="photo ${cls}" ${name === 'hero' ? '' : 'loading="lazy"'} />`;
+    // To use the shop's own photos, replace the files in /images and keep the names.
+    const DRAWN = { slats: '#B5895A', marble: '#F4F6F7' }; // no sample photo for these, so they are drawn
+    function renderPhoto(name, label, sizeClass = "h-56", caption = false) {
+      const alt = label.replace(/&/g, '&amp;');
+      const pic = DRAWN[name]
+        ? `<div role="img" aria-label="${alt}" class="${name} w-full h-full" style="background-color:${DRAWN[name]}"></div>`
+        : `<img src="images/${name}.jpg" alt="${alt}" ${name === 'hero' ? '' : 'loading="lazy"'} />`;
+      return `<figure class="photo ${sizeClass}">${pic}${caption ? `<figcaption>${alt}</figcaption>` : ''}</figure>`;
+    }
 
-    // Texture for each swatch: by code first, then by category for items the owner adds
-    const TEXTURES = { 'AHD-SF-104': 'velvet', 'AHD-WP-401': 'leaves', Sofas: 'weave', Curtains: 'folds', Blinds: 'slats', Wallpaper: 'weave', Interiors: 'marble' };
-    const swatchLook = item => item.code === 'AHD-WP-408'
-      ? `class="swatch" style="background-color:${item.swatch};background-image:url(images/damask.jpg);background-blend-mode:luminosity"`
-      : `class="swatch ${TEXTURES[item.code] || TEXTURES[item.category] || 'weave'}" style="background-color:${item.swatch}"`;
+    const TEXTURES = { 'AHD-SF-104': 'velvet', 'AHD-WP-401': 'leaves', 'AHD-WP-408': 'damask', Sofas: 'weave', Curtains: 'folds', Blinds: 'slats', Wallpaper: 'weave', Interiors: 'marble' };
 
+    // Catalogue Filter State
     let catFilter = { category: 'All', colour: 'All', room: 'All' };
 
-    function renderCatalogueSection() {
-      const opts = {
-        category: ['All', 'Sofas', 'Curtains', 'Blinds', 'Wallpaper', 'Interiors'],
-        colour: ['All', ...new Set(appState.catalogue.map(i => i.colour))],
-        room: ['All', ...new Set(appState.catalogue.map(i => i.room))]
-      };
-      const names = { category: 'Type', colour: 'Colour', room: 'Room' };
-      const list = appState.catalogue.filter(item => Object.keys(opts).every(k => catFilter[k] === 'All' || item[k] === catFilter[k]));
+    function renderCatalogueSection(defaultCategory = 'All') {
+      const categories = ['All', 'Sofas', 'Curtains', 'Blinds', 'Wallpaper', 'Interiors'];
+      const colours = ['All', ...new Set(appState.catalogue.map(i => i.colour))];
+      const rooms = ['All', ...new Set(appState.catalogue.map(i => i.room))];
+
+      const filtered = appState.catalogue.filter(item => {
+        const matchCat = catFilter.category === 'All' || item.category === catFilter.category;
+        const matchCol = catFilter.colour === 'All' || item.colour === catFilter.colour;
+        const matchRoom = catFilter.room === 'All' || item.room === catFilter.room;
+        return matchCat && matchCol && matchRoom;
+      });
 
       return `
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
-          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
-            <div class="max-w-xl">
-              <h2 class="font-display text-3xl sm:text-[42px] leading-tight text-navy">${t('sec_catalogue')}</h2>
-              <p class="mt-2">${t('cat_sub')}</p>
+        <section class="bg-white rounded-3xl p-5 sm:p-8 border border-linen-deep shadow-sm">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">Swatch &amp; Sample Explorer</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1">${t('sec_catalogue')}</h2>
+              <p class="text-sm text-slate-600 mt-1">Filter fabrics, blinds, and wallpapers by type, colour, or room, and send your shortlisted sample directly to us on WhatsApp.</p>
             </div>
-            <div class="grid grid-cols-3 gap-2 sm:gap-3">
-              ${Object.keys(opts).map(k => `
-                <label class="text-xs font-semibold">${names[k]}
-                  <select id="cat-${k}" onchange="updateCatFilter('${k}', this.value)" class="mt-1 block w-full h-12 border border-navy/40 rounded-lg bg-white px-2 text-base font-medium">
-                    ${opts[k].map(c => `<option ${catFilter[k] === c ? 'selected' : ''}>${c}</option>`).join('')}
-                  </select>
-                </label>`).join('')}
+            <button onclick="resetCatalogueFilters()" class="self-start text-xs font-bold text-navy underline hover:text-mustard-dark">Reset Filters</button>
+          </div>
+
+          <!-- Filters Bar -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-linen p-3.5 rounded-2xl border border-linen-deep mb-6">
+            <div>
+              <label class="block text-xs font-bold text-navy uppercase mb-1">Material / Type</label>
+              <select onchange="updateCatFilter('category', this.value)" class="w-full rounded-xl border border-linen-deep bg-white px-3 py-2 text-sm font-medium text-navy focus:outline-none focus:border-mustard">
+                ${categories.map(c => `<option value="${c}" ${catFilter.category === c ? 'selected' : ''}>${c}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy uppercase mb-1">Colour Shade</label>
+              <select onchange="updateCatFilter('colour', this.value)" class="w-full rounded-xl border border-linen-deep bg-white px-3 py-2 text-sm font-medium text-navy focus:outline-none focus:border-mustard">
+                ${colours.map(c => `<option value="${c}" ${catFilter.colour === c ? 'selected' : ''}>${c}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-navy uppercase mb-1">Room Type</label>
+              <select onchange="updateCatFilter('room', this.value)" class="w-full rounded-xl border border-linen-deep bg-white px-3 py-2 text-sm font-medium text-navy focus:outline-none focus:border-mustard">
+                ${rooms.map(r => `<option value="${r}" ${catFilter.room === r ? 'selected' : ''}>${r}</option>`).join('')}
+              </select>
             </div>
           </div>
-          ${list.length ? `
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 sm:gap-x-6 gap-y-10">
-              ${list.map(item => `
-                <article>
-                  <div ${swatchLook(item)}></div>
-                  <h3 class="mt-3 text-lg font-bold leading-snug">${item.name}</h3>
-                  <p class="text-sm mt-1">${item.note}</p>
-                  <p class="text-xs mt-1 text-navy-muted">${item.code}</p>
-                  <a href="${wa(`Hello Amar Home Decor, is this available? ${item.name} (${item.code}), ${item.colour}.`)}" target="_blank" rel="noopener" class="link inline-block mt-2">Ask on WhatsApp</a>
-                </article>`).join('')}
-            </div>` : `
-            <p class="bg-linen-warm p-8">Nothing matches that mix here, but the shop has more than this page does. <button onclick="resetCatalogueFilters()" class="link">Show all samples</button></p>`}
-        </section>`;
+
+          <!-- Swatch Grid -->
+          ${filtered.length === 0 ? `
+            <div class="text-center py-10 bg-linen-warm rounded-2xl">
+              <p class="font-semibold text-navy">No swatches match the selected combination.</p>
+              <button onclick="resetCatalogueFilters()" class="mt-2 px-4 py-2 rounded-xl bg-navy text-white text-xs font-bold">Show All Samples</button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              ${filtered.map(item => {
+                const waText = encodeURIComponent(`Hello Amar Home Decor, I am interested in this sample from your catalogue:\n• Item: ${item.name} (${item.code})\n• Category: ${item.category}\n• Colour: ${item.colour}\n• Room: ${item.room}\nPlease share availability and details.`);
+                return `
+                  <div class="rounded-2xl border border-linen-deep bg-linen/60 overflow-hidden flex flex-col justify-between hover:shadow-md transition">
+                    <div>
+                      <!-- Fabric Swatch Visual Header -->
+                      <div class="${TEXTURES[item.code] || TEXTURES[item.category] || 'weave'} h-32 w-full relative flex items-end p-3 border-b border-linen-deep" style="background-color: ${item.swatch};">
+                        <span class="relative z-10 text-xs font-bold uppercase tracking-wider bg-white/95 text-navy px-2.5 py-1 rounded-lg shadow-xs">
+                          ${item.category} • ${item.code}
+                        </span>
+                      </div>
+                      <div class="p-4">
+                        <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-500 mb-1">
+                          <span>${item.colour}</span>
+                          <span>•</span>
+                          <span>${item.room}</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-navy leading-snug">${item.name}</h3>
+                        <p class="text-xs text-slate-600 mt-1.5">${item.note}</p>
+                      </div>
+                    </div>
+                    <div class="p-4 pt-0 flex flex-col gap-2">
+                      <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=${waText}" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-1.5 bg-[#25D366] hover:opacity-95 text-navy-dark font-bold text-xs py-2.5 px-3 rounded-xl transition">
+                        <span>Send on WhatsApp</span>
+                      </a>
+                      <button onclick="navigateTo('quote', '${item.category}')" class="w-full inline-flex items-center justify-center bg-white hover:bg-linen-warm text-navy border border-linen-deep font-semibold text-xs py-2 px-3 rounded-xl transition">
+                        Estimate in Quote Builder
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `}
+        </section>
+      `;
     }
 
     function updateCatFilter(key, val) {
       catFilter[key] = val;
       renderPage(appState.currentPage);
-      document.getElementById(`cat-${key}`)?.focus({ preventScroll: true });
     }
 
     function resetCatalogueFilters() {
@@ -596,202 +775,430 @@
       renderPage(appState.currentPage);
     }
 
-    function renderVisitBand() {
-      return `
-        <section class="bg-blush">
-          <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2">
-            <div class="h-72 sm:h-96 lg:h-[460px]">${photo('stitching', 'Sewing machine, iron and printed fabric on a work table', 'object-bottom')}</div>
-            <div class="px-4 sm:px-6 lg:px-14 py-12 lg:py-16 self-center">
-              <h2 class="font-display text-3xl sm:text-[42px] leading-tight text-navy">${t('sec_visit')}</h2>
-              <p class="mt-4 max-w-lg">${t('visit_sub')}</p>
-              <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
-                <button onclick="navigateTo('quote')" class="btn btn-dark">${t('visit_cta')}</button>
-                <a href="tel:+919819141144" class="link">98191 41144</a>
-              </div>
-            </div>
-          </div>
-        </section>`;
-    }
-
     // =========================================================================
-    // 5. PAGE RENDERERS
+    // 5. PAGE RENDERERS (All 9 Pages)
     // =========================================================================
     function renderPage(pageId) {
       const container = document.getElementById('app-content');
       if (!container) return;
-      const pages = { home: renderHomePage, gallery: renderGalleryPage, quote: renderQuotePage, contact: renderContactPage };
-      container.innerHTML = SERVICE_PAGES[pageId] ? renderServicePage(pageId) : (pages[pageId] || renderHomePage)();
+
+      switch (pageId) {
+        case 'home': container.innerHTML = renderHomePage(); break;
+        case 'sofas': container.innerHTML = renderSofasPage(); break;
+        case 'curtains': container.innerHTML = renderCurtainsPage(); break;
+        case 'wallpaper': container.innerHTML = renderWallpaperPage(); break;
+        case 'mattresses': container.innerHTML = renderMattressesPage(); break;
+        case 'interiors': container.innerHTML = renderInteriorsPage(); break;
+        case 'gallery': container.innerHTML = renderGalleryPage(); break;
+        case 'quote': container.innerHTML = renderQuotePage(); break;
+        case 'contact': container.innerHTML = renderContactPage(); break;
+        default: container.innerHTML = renderHomePage();
+      }
       applyStaticTranslations();
     }
 
-    // --- HOME ---
+    // --- PAGE 1: HOME ---
     function renderHomePage() {
-      const tile = (id, img, alt, title, line, span, height) => `
-        <a href="#${id}" onclick="navigateTo('${id}'); return false;" class="group block ${span}">
-          <div class="overflow-hidden ${height}">${photo(img, alt, 'transition-transform duration-500 group-hover:scale-[1.03]')}</div>
-          <h3 class="font-display text-2xl sm:text-[28px] leading-tight text-navy mt-4 group-hover:underline decoration-mustard decoration-2 underline-offset-4">${title}</h3>
-          <p class="mt-1 max-w-md">${line}</p>
-        </a>`;
+      const services = [
+        { id: 'sofas', img: 'sofa', title: "Sofas & Cushion Covers", desc: "New custom sofas, re-upholstery, cushion covers & professional sofa cleaning in Dombivli East.", tag: "Custom Upholstery" },
+        { id: 'curtains', img: 'curtains', title: "Curtains & Bamboo Blinds", desc: "Sheer & blackout curtains, custom stitching, tracks, roller blinds & natural bamboo chik blinds.", tag: "Curtain Shop in Dombivli East" },
+        { id: 'wallpaper', img: 'wallpaper', title: "3D & Textured Wallpapers", desc: "Living room accent walls, bedroom wallpapers, vinyl rolls & custom mural installations.", tag: "Home Catalog Visit" },
+        { id: 'mattresses', img: 'bedroom', title: "Orthopedic & Custom Mattresses", desc: "Supportive orthopedic, memory foam, and custom-size mattresses tailored to your bed frame.", tag: "Comfort & Support" },
+        { id: 'interiors', img: 'panelling', title: "UV Marble Sheets & Flooring", desc: "High-gloss UV marble wall panels, PVC/wooden flooring, and bespoke furniture carpentry.", tag: "Complete Interiors" },
+        { id: 'gallery', img: 'armchair', title: "Gallery", desc: "Browse rooms, fabrics and finishes, and tell us which one you would like for your home.", tag: "Room Ideas" }
+      ];
 
       return `
-        <section class="bg-navy text-white grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
-          <div class="order-2 lg:order-1 px-4 sm:px-6 lg:pl-[max(1.5rem,calc((100vw-80rem)/2+1.5rem))] lg:pr-12 py-10 lg:py-20 self-center">
-            <h1 class="font-display text-[38px] sm:text-5xl xl:text-[60px] leading-[1.08]">${t('hero_title')}</h1>
-            <p class="mt-5 text-lg sm:text-xl leading-relaxed max-w-lg">${t('hero_sub')}</p>
-            <div class="mt-8 flex flex-wrap gap-3">
-              <button onclick="navigateTo('quote')" class="btn btn-main">${t('hero_cta_quote')}</button>
-              <a href="${wa('Hello Amar Home Decor, I saw your website and have a question.')}" target="_blank" rel="noopener" class="btn btn-line">${t('hero_cta_wa')}</a>
-            </div>
-          </div>
-          <div class="order-1 lg:order-2 h-[44vh] min-h-[270px] lg:h-[620px]">${photo('hero', 'Grey sofa with teal cushions in front of a window with sheer curtains')}</div>
-        </section>
-
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
-          <h2 class="font-display text-3xl sm:text-[42px] leading-tight text-navy mb-9 max-w-2xl">${t('sec_services')}</h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-x-6 gap-y-12">
-            ${tile('sofas', 'sofa', 'Pale blue two-seater sofa with patterned cushions', t('nav_sofas'), 'New sofas built to your room, old ones re-covered, and cleaning at home.', 'lg:col-span-7', 'h-72 lg:h-[430px]')}
-            ${tile('curtains', 'curtains', 'Bedroom with full-length sheer curtains', t('nav_curtains'), 'Stitched to your window, with the rods and tracks fitted.', 'lg:col-span-5', 'h-72 lg:h-[430px]')}
-            ${tile('wallpaper', 'wallpaper', 'Yellow and grey zigzag wallpaper behind an old sewing machine', t('nav_wallpaper'), 'Plain textures, big patterns, or your own picture as a mural.', 'lg:col-span-4', 'h-64')}
-            ${tile('mattresses', 'bedding', 'White pillows and bedding', t('nav_mattresses'), 'Come and lie down on a few before you decide.', 'lg:col-span-4', 'h-64')}
-            ${tile('interiors', 'panelling', 'Sitting area with a panelled feature wall', t('nav_interiors'), 'UV marble sheets, wood-look flooring and made-to-order furniture.', 'sm:col-span-2 lg:col-span-4', 'h-64')}
-          </div>
-        </section>
-
-        ${renderVisitBand()}
-        ${renderCatalogueSection()}
-
-        <section class="bg-navy text-white">
-          <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10">
-            <h2 class="lg:col-span-4 font-display text-3xl sm:text-[42px] leading-tight">${t('sec_offers')}</h2>
-            <div class="lg:col-span-8 border-t border-white/30">
-              ${appState.offers.filter(o => o.active).map(o => `
-                <div class="py-6 border-b border-white/30 grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_auto] gap-x-8 gap-y-3 sm:items-center">
-                  <div>
-                    <h3 class="font-display text-2xl">${o.title}</h3>
-                    <p class="mt-1 max-w-xl">${o.desc}</p>
-                  </div>
-                  <a href="${wa(`Hello Amar Home Decor, please tell me about: ${o.title}.`)}" target="_blank" rel="noopener" class="link">Ask for details</a>
-                </div>`).join('')}
-            </div>
-          </div>
-        </section>`;
-    }
-
-    // --- SERVICE PAGES: one layout, the content lives here ---
-    const SERVICE_PAGES = {
-      sofas: {
-        img: 'armchair', alt: 'Armchair covered in orange patterned fabric', title: 'A sofa that fits your room, in a fabric you picked',
-        intro: 'L-shapes, 3+1+1 sets and sofa-cum-beds, built to the space you have. If your old sofa still has a good frame, we can re-cover it instead.',
-        cta: 'Get a sofa quote', ask: 'Hello Amar Home Decor, I have a question about sofas.',
-        rows: [
-          ['sofa', 'Pale blue two-seater sofa', 'New sofas and repairs', 'Tell us the wall length and how many people need to sit. You choose the foam, the armrests and the fabric.'],
-          ['cushions', 'Green and printed cushions on a grey sofa', 'Cushion covers', 'Ready-made or stitched to match your sofa and curtains. We also make diwan sets and bolster covers.'],
-          ['floor', 'Grey sofa in a room with a brick wall', 'Sofa cleaning at home', 'Shampooing and dust removal for fabric and leatherette sofas, done at your place in Dombivli East.']
-        ]
-      },
-      curtains: {
-        img: 'loft', alt: 'Tall windows with long pale curtains', title: 'Curtains stitched to your window, not cut from a packet',
-        intro: 'Sheers for daylight, blackout for the bedroom, or both on a double track. We stitch them, bring the rods and put them up.',
-        cta: 'Get a curtain quote', ask: 'Hello Amar Home Decor, I have a question about curtains or blinds.',
-        rows: [
-          ['window', 'Linen curtains drawn across a window', 'Curtains', 'Pick the cloth, then the style: eyelet or American pleat. Rods and tracks are fitted when we hang them.'],
-          ['slats', 'Woven bamboo blind texture', 'Bamboo blinds', 'Woven chik blinds keep the afternoon sun off a balcony and still let air through. Made to your width and drop.'],
-          ['blinds', 'Bright room with a zebra blind on the window', 'Roller, zebra and Roman blinds', 'A neat choice for kitchens, studies and small windows where a full curtain gets in the way.']
-        ]
-      },
-      wallpaper: {
-        img: 'wallpaper', alt: 'Yellow and grey zigzag wallpaper behind an old sewing machine', title: 'One wall of wallpaper can change the whole room',
-        intro: 'Most people start with the TV wall or the wall behind the bed. Look through the sample books at the shop, or ask us to bring them to you.',
-        cta: 'Work out the rolls', ask: 'Hello Amar Home Decor, please show me some wallpaper designs.',
-        rows: [
-          ['damask', 'Green leaf pattern with a woven texture', 'Textured and 3D rolls', 'Vinyl papers with a raised surface. The washable ones are a good pick for homes with small children.'],
-          ['panelling', 'Feature wall behind yellow chairs', 'Custom murals', 'Send us a picture you like and the size of your wall, and we will tell you if it will print well.']
-        ]
-      },
-      mattresses: {
-        img: 'bedroom', alt: 'Double bed in a warm wood bedroom', title: 'Try the mattress before you take it home',
-        intro: 'Firm or soft is hard to judge from a photo. Come to the shop on Manpada Road and lie down on a few.',
-        cta: 'Get a mattress quote', ask: 'Hello Amar Home Decor, I am looking for a mattress.',
-        rows: [
-          ['headboard', 'Bed with a white padded headboard', 'Firm and orthopedic', 'Rebonded and high-density foam, for people who like a flat, firm bed.'],
-          ['bedding', 'White pillows and rumpled bedding', 'Memory foam and spring', 'Softer on the shoulders and hips. Pocket springs also help if one of you turns a lot at night.'],
-          ['curtains', 'Large bed in a bright room', 'Odd sizes', 'Old wooden cots are rarely standard. We measure yours and order to fit, with protectors and pillows if you need them.']
-        ]
-      },
-      interiors: {
-        img: 'panelling', alt: 'Panelled feature wall behind yellow chairs', title: 'New walls and floors without breaking the old ones',
-        intro: 'Marble-look sheets, fluted panels and plank flooring go over what is already there, so there is far less dust and mess.',
-        cta: 'Get an interiors quote', ask: 'Hello Amar Home Decor, I have a question about UV marble sheets, flooring or furniture.',
-        rows: [
-          ['marble', 'White marble-look sheet with grey veins', 'UV marble sheets and panels', 'Glossy 8 x 4 ft sheets for the TV wall or passage. They wipe clean and stand up to damp better than paint.'],
-          ['floor', 'Dark wood plank floor and grey sofa', 'Flooring', 'Wood-look laminate, waterproof vinyl planks and artificial grass, laid over your existing tiles.'],
-          ['headboard', 'Padded headboard and fitted wardrobe', 'Furniture', 'Padded headboards, centre tables and dining chairs, made to go with your curtains and sofa.']
-        ]
-      }
-    };
-
-    function renderServicePage(id) {
-      const p = SERVICE_PAGES[id];
-      return `
-        <section class="bg-navy text-white grid grid-cols-1 lg:grid-cols-2">
-          <div class="px-4 sm:px-6 lg:pl-[max(1.5rem,calc((100vw-80rem)/2+1.5rem))] lg:pr-12 py-12 lg:py-16 self-center">
-            <h1 class="font-display text-4xl sm:text-5xl leading-[1.1]">${p.title}</h1>
-            <p class="mt-5 text-lg max-w-lg">${p.intro}</p>
-            <div class="mt-8 flex flex-wrap gap-3">
-              <button onclick="navigateTo('quote', '${id}')" class="btn btn-main">${p.cta}</button>
-              <a href="${wa(p.ask)}" target="_blank" rel="noopener" class="btn btn-line">${t('hero_cta_wa')}</a>
-            </div>
-          </div>
-          <div class="h-72 sm:h-96 lg:h-[500px]">${photo(p.img, p.alt)}</div>
-        </section>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20 space-y-14 lg:space-y-20">
-          ${p.rows.map(([img, alt, title, text], i) => `
-            <section class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-14 items-center">
-              <div class="h-64 sm:h-80 ${i % 2 ? 'md:order-2' : ''}">${photo(img, alt)}</div>
-              <div>
-                <h2 class="font-display text-3xl sm:text-4xl leading-tight text-navy">${title}</h2>
-                <p class="mt-3 text-lg max-w-md">${text}</p>
+        <!-- HERO SECTION -->
+        <section class="navy-weave text-linen relative overflow-hidden border-b-4 border-mustard">
+          <div class="max-w-7xl mx-auto px-4 py-10 sm:py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div class="lg:col-span-7 space-y-5">
+              <div class="inline-flex flex-wrap items-center gap-x-2 px-3.5 py-1.5 rounded-2xl bg-white/10 border border-mustard/40 text-mustard text-xs font-semibold">
+                <span>★ 4.9/5 Google Rating (273+ reviews)</span>
+                <span class="text-white/40">•</span>
+                <span class="text-linen" data-i18n="hero_badge">${t('hero_badge')}</span>
               </div>
-            </section>`).join('')}
+
+              <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight" data-i18n="hero_title">
+                ${t('hero_title')}
+              </h1>
+
+              <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl" data-i18n="hero_sub">
+                ${t('hero_sub')}
+              </p>
+
+              <!-- Primary Action Buttons -->
+              <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3 pt-2">
+                <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=Hello%20Amar%20Home%20Decor%2C%20I%20would%20like%20to%20enquire%20about%20home%20furnishings%20in%20Dombivli%20East." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:opacity-95 text-navy-dark font-bold text-sm sm:text-[15px] px-5 py-3.5 rounded-xl whitespace-nowrap shadow-lg transition">
+                  <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="5.5 5.5 13 13"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                  <span data-i18n="hero_cta_wa">${t('hero_cta_wa')}</span>
+                </a>
+
+                <button onclick="navigateTo('quote')" class="inline-flex items-center justify-center gap-2 bg-mustard hover:bg-[#E5AC3F] text-navy-dark font-bold text-sm sm:text-[15px] px-5 py-3.5 rounded-xl whitespace-nowrap shadow-lg transition">
+                  <span data-i18n="hero_cta_quote">${t('hero_cta_quote')}</span>
+                </button>
+
+                <a href="tel:+919819141144" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-bold text-sm sm:text-[15px] px-5 py-3.5 rounded-xl whitespace-nowrap transition">
+                  <span>Call 98191 41144</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero Visual Card -->
+            <div class="lg:col-span-5">
+              <div class="bg-linen p-4 rounded-3xl shadow-2xl border-2 border-mustard/60 text-navy">
+                ${renderPhoto('hero', "Living room with a grey sofa and sheer curtains", "h-64 sm:h-72")}
+                <div class="mt-4 flex items-center justify-between gap-3 px-1">
+                  <div>
+                    <p class="font-display font-bold text-sm text-navy">Visit us on Manpada Road</p>
+                    <p class="text-xs text-slate-600">Opp. Kasturi Plaza, Dombivli East 421201</p>
+                  </div>
+                  <a href="https://www.google.com/search?q=Amar+Home+Decor+Manpada+Road+Dombivli+East" target="_blank" rel="noopener" class="shrink-0 px-3 py-2 rounded-xl bg-navy text-mustard text-xs font-bold hover:bg-navy-light transition whitespace-nowrap">Google reviews ★</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="max-w-7xl mx-auto px-4 space-y-14 mt-12">
+          <!-- CORE SERVICES GRID -->
+          <section>
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">What We Offer in Dombivli East</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1" data-i18n="sec_services">${t('sec_services')}</h2>
+              </div>
+              <button onclick="navigateTo('quote')" class="self-start text-sm font-bold text-navy hover:text-mustard-dark flex items-center gap-1">
+                Request Custom Quote <span>→</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              ${services.map(srv => `
+                <div onclick="navigateTo('${srv.id}')" class="stitched-card cursor-pointer bg-white rounded-3xl p-6 border border-linen-deep hover:border-mustard shadow-xs hover:shadow-md transition flex flex-col justify-between group">
+                  <div>
+                    ${renderPhoto(srv.img, srv.title, "h-44 mb-4")}
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-linen-warm text-navy mb-3">
+                      ${srv.tag}
+                    </span>
+                    <h3 class="font-display font-extrabold text-xl text-navy group-hover:text-mustard-dark transition">${srv.title}</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">${srv.desc}</p>
+                  </div>
+                  <div class="mt-5 pt-3 border-t border-linen-warm flex items-center justify-between text-xs font-bold text-navy">
+                    <span>Explore Designs &amp; Options</span>
+                    <span class="w-7 h-7 rounded-full bg-linen-warm group-hover:bg-mustard group-hover:text-navy-dark flex items-center justify-center transition">→</span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- INTERACTIVE FABRIC & WALLPAPER CATALOGUE -->
+          ${renderCatalogueSection('All')}
+
+          <!-- OFFERS & PACKAGES SECTION -->
+          <section class="bg-linen-warm rounded-3xl p-6 sm:p-8 border border-linen-deep">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">Special Bundles</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy mt-1" data-i18n="sec_offers">${t('sec_offers')}</h2>
+              </div>
+              <span class="text-xs text-slate-500">Ask in the shop for current package terms</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+              ${appState.offers.filter(o => o.active).map(offer => {
+                const msg = encodeURIComponent(`Hello Amar Home Decor, I would like to know more about the "${offer.title}" package.`);
+                return `
+                  <div class="bg-white rounded-2xl p-5 border border-linen-deep shadow-xs flex flex-col justify-between">
+                    <div>
+                      <span class="inline-block px-3 py-1 rounded-full bg-mustard/25 text-navy font-bold text-xs mb-3">${offer.tag}</span>
+                      <h3 class="font-display font-bold text-lg text-navy">${offer.title}</h3>
+                      <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">${offer.desc}</p>
+                    </div>
+                    <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=${msg}" target="_blank" rel="noopener" class="mt-5 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-xs transition">
+                      Enquire About Package on WhatsApp
+                    </a>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <!-- WORK PHOTOS & QUICK ENQUIRY BANNER -->
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center bg-white rounded-3xl p-6 sm:p-8 border border-linen-deep shadow-sm">
+            <div class="lg:col-span-7 grid grid-cols-2 gap-3">
+              ${renderPhoto('sofa', "Sofas & Cushions", "h-44", true)}
+              ${renderPhoto('curtains', "Sheer Curtains", "h-44", true)}
+              ${renderPhoto('slats', "Bamboo Blinds", "h-44", true)}
+              ${renderPhoto('panelling', "Wall Panels", "h-44", true)}
+            </div>
+            <div class="lg:col-span-5 space-y-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">Home Measurement &amp; Catalog Visit</span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy">Not sure about sizes or fabric combinations?</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Book a measurement visit at your home in Dombivli East, Dombivli West, or Kalyan. We bring fabric swatch books and wallpaper catalogs directly to your living room.
+              </p>
+              <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <button onclick="navigateTo('quote')" class="px-5 py-3.5 rounded-xl bg-mustard hover:bg-[#E5AC3F] text-navy-dark font-extrabold text-sm transition">
+                  Book Measurement Visit
+                </button>
+                <button onclick="navigateTo('gallery')" class="px-5 py-3.5 rounded-xl bg-linen-warm hover:bg-linen-deep text-navy font-bold text-sm transition">
+                  View Full Gallery
+                </button>
+              </div>
+            </div>
+          </section>
         </div>
-        ${renderVisitBand()}
-        ${id === 'mattresses' ? '' : renderCatalogueSection()}`;
+      `;
     }
 
-    // --- ROOM IDEAS ---
+    // --- PAGE 2: SOFAS AND COVERS ---
+    function renderSofasPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-10">
+          <div class="navy-weave text-white rounded-3xl p-6 sm:p-10 border-b-4 border-mustard">
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard">Sofa Makers &amp; Upholstery in Dombivli East</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl mt-1">Custom Sofas, Cushion Covers &amp; Sofa Cleaning</h1>
+            <p class="text-slate-200 text-sm sm:text-base mt-3 max-w-3xl leading-relaxed">
+              From brand-new L-shape and 3+1+1 sofas built to your living room dimensions to complete sofa re-upholstery, tailored cushion covers, and deep sofa shampooing/cleaning in Dombivli East.
+            </p>
+            <div class="flex flex-wrap gap-3 mt-6">
+              <button onclick="navigateTo('quote', 'sofas')" class="bg-mustard text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Get Sofa Estimate</button>
+              <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=Hello%20Amar%20Home%20Decor%2C%20I%20want%20to%20enquire%20about%20Sofas%20%2F%20Cushion%20Covers%20%2F%20Sofa%20Cleaning." target="_blank" rel="noopener" class="bg-[#25D366] text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">WhatsApp Sofa Enquiry</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('sofa', "Custom Living Room Sofas", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">New Custom Sofas &amp; Repair</h2>
+              <p class="text-sm text-slate-600 mt-2">Built to fit compact or spacious Dombivli apartments. Choose high-density foam comfort, armrest styles, and stain-resistant upholstery fabrics.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('cushions', "Designer Cushion Covers & Bolsters", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Tailored Cushion Covers</h2>
+              <p class="text-sm text-slate-600 mt-2">Ready-made and custom-stitched cushion covers, diwan sets, and bolster covers matched to your curtains and sofa shade.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('floor', "Professional Sofa Cleaning", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Doorstep Sofa Cleaning</h2>
+              <p class="text-sm text-slate-600 mt-2">Deep fabric and leatherette sofa cleaning at your home in Dombivli East to remove dust, stains, and allergens safely.</p>
+            </div>
+          </div>
+
+          ${renderCatalogueSection('Sofas')}
+        </div>
+      `;
+    }
+
+    // --- PAGE 3: CURTAINS AND BLINDS ---
+    function renderCurtainsPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-10">
+          <div class="navy-weave text-white rounded-3xl p-6 sm:p-10 border-b-4 border-mustard">
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard">Curtain Shop in Dombivli East</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl mt-1">Designer Curtains, Tracks &amp; Bamboo Blinds</h1>
+            <p class="text-slate-200 text-sm sm:text-base mt-3 max-w-3xl leading-relaxed">
+              Complete window dressing solutions on Manpada Road: sheer curtains, blackout bedroom drapes, eyelet and American pleat stitching, heavy-duty tracks/rods, zebra/roller blinds, and natural bamboo blinds.
+            </p>
+            <div class="flex flex-wrap gap-3 mt-6">
+              <button onclick="navigateTo('quote', 'curtains')" class="bg-mustard text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Estimate Curtains / Blinds</button>
+              <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=Hello%20Amar%20Home%20Decor%2C%20I%20am%20looking%20for%20Curtains%20or%20Bamboo%20Blinds%20in%20Dombivli." target="_blank" rel="noopener" class="bg-[#25D366] text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Ask on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('window', "Sheer & Blackout Drapes", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Custom Stitched Curtains</h2>
+              <p class="text-sm text-slate-600 mt-2">Choose from hundreds of textured jacquards, linens, and light-filtering sheers with precision tailoring and on-site rod/track fitting.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('slats', "Natural Balcony Bamboo Blinds", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Bamboo Blinds (Chik)</h2>
+              <p class="text-sm text-slate-600 mt-2">Eco-friendly woven bamboo blinds ideal for Dombivli balconies, french windows, and verandas to block harsh afternoon heat and rain spray.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('blinds', "Roller, Zebra & Roman Blinds", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Zebra &amp; Roller Blinds</h2>
+              <p class="text-sm text-slate-600 mt-2">Sleek day-and-night zebra blinds, blackout roller shades, and soft Roman blinds measured and fitted to exact window frames.</p>
+            </div>
+          </div>
+
+          ${renderCatalogueSection('Curtains')}
+        </div>
+      `;
+    }
+
+    // --- PAGE 4: WALLPAPER ---
+    function renderWallpaperPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-10">
+          <div class="navy-weave text-white rounded-3xl p-6 sm:p-10 border-b-4 border-mustard">
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard">Wall Coverings in Dombivli East</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl mt-1">3D, Textured &amp; Customized Wallpapers</h1>
+            <p class="text-slate-200 text-sm sm:text-base mt-3 max-w-3xl leading-relaxed">
+              Give your living room TV wall, master bedroom, or kids' room an instant upgrade without messy paint fumes. Washable vinyl rolls and seamless custom wall murals installed by skilled technicians.
+            </p>
+            <div class="flex flex-wrap gap-3 mt-6">
+              <button onclick="navigateTo('quote', 'wallpaper')" class="bg-mustard text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Calculate Wallpaper Rolls</button>
+              <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=Hello%20Amar%20Home%20Decor%2C%20please%20share%20wallpaper%20designs%20or%20book%20a%20catalog%20visit." target="_blank" rel="noopener" class="bg-[#25D366] text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Request Wallpaper Catalog</a>
+            </div>
+          </div>
+
+          <!-- Coming Soon: Room Visualiser Card (LATER Phase) -->
+          <div class="bg-linen-warm stitched-border rounded-3xl p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-navy text-mustard text-xs font-bold mb-2">Coming soon</span>
+              <h2 class="font-display font-bold text-xl text-navy">Interactive Room Visualiser for Wallpaper &amp; Curtains</h2>
+              <p class="text-sm text-slate-600 mt-1">Soon you will be able to upload a photo of your own wall or window and preview Amar Home Decor wallpapers and curtains live. Until launch, book a physical sample book visit!</p>
+            </div>
+            <button onclick="navigateTo('quote', 'wallpaper')" class="shrink-0 px-5 py-3 rounded-xl bg-navy text-white font-bold text-xs sm:text-sm">
+              Book Home Catalog Visit
+            </button>
+          </div>
+
+          ${renderCatalogueSection('Wallpaper')}
+        </div>
+      `;
+    }
+
+    // --- PAGE 5: MATTRESSES ---
+    function renderMattressesPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-10">
+          <div class="navy-weave text-white rounded-3xl p-6 sm:p-10 border-b-4 border-mustard">
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard">Sleep &amp; Comfort Showroom</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl mt-1">Orthopedic, Memory Foam &amp; Custom Mattresses</h1>
+            <p class="text-slate-200 text-sm sm:text-base mt-3 max-w-3xl leading-relaxed">
+              Visit Amar Home Decor on Manpada Road to test firmness levels in person. We supply standard King, Queen, Single, and custom-dimension mattresses for wooden and hydraulic beds.
+            </p>
+            <div class="flex flex-wrap gap-3 mt-6">
+              <button onclick="navigateTo('quote', 'mattresses')" class="bg-mustard text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Get Mattress Quote</button>
+              <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=Hello%20Amar%20Home%20Decor%2C%20I%20am%20looking%20for%20a%20mattress%20in%20Dombivli%20East." target="_blank" rel="noopener" class="bg-[#25D366] text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Enquire on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('headboard', "Orthopedic & Rebonded Foam", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Orthopedic Support</h2>
+              <p class="text-sm text-slate-600 mt-2">High-density rebonded and orthopedic foam mattresses engineered for healthy spine alignment and everyday durability.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('bedding', "Memory Foam & Pocket Spring", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Memory Foam &amp; Spring</h2>
+              <p class="text-sm text-slate-600 mt-2">Pressure-relieving memory foam top layers and zero-partner-disturbance pocket spring mattresses in multiple thicknesses.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('bedroom', "Custom-Size & Folding Mattresses", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Custom Sizes &amp; Protectors</h2>
+              <p class="text-sm text-slate-600 mt-2">Non-standard bed dimensions measured accurately at your home, plus waterproof mattress protectors and pillows.</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // --- PAGE 6: HOME INTERIORS ---
+    function renderInteriorsPage() {
+      return `
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-10">
+          <div class="navy-weave text-white rounded-3xl p-6 sm:p-10 border-b-4 border-mustard">
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard">Surface &amp; Interior Solutions</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl mt-1">UV Marble Sheets, Flooring &amp; Custom Furniture</h1>
+            <p class="text-slate-200 text-sm sm:text-base mt-3 max-w-3xl leading-relaxed">
+              Modernize your living room TV unit, passage walls, and bedrooms with glossy UV marble sheets, durable PVC/wooden plank flooring, fluted wall panels, and custom furniture work in Dombivli East.
+            </p>
+            <div class="flex flex-wrap gap-3 mt-6">
+              <button onclick="navigateTo('quote', 'interiors')" class="bg-mustard text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Get Interior Estimate</button>
+              <a href="https://wa.me/${STORE_CONFIG.phoneRaw}?text=Hello%20Amar%20Home%20Decor%2C%20I%20would%20like%20to%20enquire%20about%20UV%20Marble%20Sheets%2C%20Flooring%20or%20Furniture." target="_blank" rel="noopener" class="bg-[#25D366] text-navy-dark font-extrabold text-sm px-5 py-3 rounded-xl">Discuss Project on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('marble', "UV Marble Sheets & Fluted Panels", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">UV Marble Sheets</h2>
+              <p class="text-sm text-slate-600 mt-2">Moisture-resistant, easy-to-clean 8x4 ft marble-finish sheets and charcoal/WPC louvers for rich TV units and lobby walls.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('floor', "Wooden & PVC Vinyl Flooring", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Flooring Solutions</h2>
+              <p class="text-sm text-slate-600 mt-2">Warm wooden laminate planks, waterproof SPC/PVC vinyl flooring, and artificial grass carpets installed cleanly over existing tiles.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-6 border border-linen-deep">
+              ${renderPhoto('headboard', "Custom Furniture & Headboards", "h-48")}
+              <h2 class="font-display font-bold text-xl text-navy mt-4">Custom Furniture</h2>
+              <p class="text-sm text-slate-600 mt-2">Cushioned bed headboards, center tables, dining chairs, and made-to-order living room furniture coordinated with your soft furnishings.</p>
+            </div>
+          </div>
+
+          ${renderCatalogueSection('Interiors')}
+        </div>
+      `;
+    }
+
+    // --- PAGE 7: GALLERY WITH CATEGORY FILTERS & BEFORE/AFTER ---
     let galleryFilter = 'All';
     function renderGalleryPage() {
+      const cats = ['All', 'Sofas & Covers', 'Curtains & Blinds', 'Wallpaper', 'Mattresses', 'Home Interiors'];
       const items = [
-        ['sofas', 'sofa', 'Pale blue two-seater with patterned cushions', 'Small sofa, big cushions'],
-        ['curtains', 'loft', 'Tall windows with pale curtains', 'Long curtains on tall windows'],
-        ['sofas', 'armchair', 'Armchair in orange patterned fabric', 'One loud chair in a plain room'],
-        ['wallpaper', 'wallpaper', 'Zigzag wallpaper in yellow and grey', 'A zigzag wall'],
-        ['curtains', 'blinds', 'White room with a zebra blind', 'Zebra blind in a child\'s room'],
-        ['interiors', 'panelling', 'Panelled wall behind yellow chairs', 'Panelled sitting area'],
-        ['mattresses', 'bedroom', 'Bed in a warm wood bedroom', 'Low bed, warm lights'],
-        ['sofas', 'cushions', 'Green cushions on a grey sofa', 'Greens on grey'],
-        ['interiors', 'floor', 'Dark plank floor and brick wall', 'Dark plank flooring'],
-        ['curtains', 'curtains', 'Bedroom with sheer curtains', 'Sheers on every window'],
-        ['mattresses', 'headboard', 'White padded headboard', 'Padded headboard']
+        { cat: 'Sofas & Covers', key: 'sofas', img: 'sofa', title: "Compact Sofa with Patterned Cushions" },
+        { cat: 'Curtains & Blinds', key: 'curtains', img: 'curtains', title: "Full-Length Bedroom Sheers" },
+        { cat: 'Wallpaper', key: 'wallpaper', img: 'wallpaper', title: "Zigzag Feature Wall" },
+        { cat: 'Home Interiors', key: 'interiors', img: 'panelling', title: "Panelled Sitting Area" },
+        { cat: 'Mattresses', key: 'mattresses', img: 'bedroom', title: "Double Bed in a Warm Bedroom" },
+        { cat: 'Sofas & Covers', key: 'sofas', img: 'armchair', title: "Statement Armchair" },
+        { cat: 'Curtains & Blinds', key: 'curtains', img: 'blinds', title: "Zebra Blind for a Kids' Room" },
+        { cat: 'Home Interiors', key: 'interiors', img: 'floor', title: "Dark Plank Flooring" },
+        { cat: 'Sofas & Covers', key: 'sofas', img: 'cushions', title: "Printed Cushion Covers" }
       ];
-      const names = { All: 'All', sofas: 'Sofas', curtains: 'Curtains', wallpaper: 'Wallpaper', mattresses: 'Bedrooms', interiors: 'Walls and floors' };
+
+      const visibleItems = galleryFilter === 'All' ? items : items.filter(i => i.cat === galleryFilter);
+
       return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
-          <h1 class="font-display text-4xl sm:text-5xl leading-tight text-navy">Room ideas</h1>
-          <p class="mt-3 text-lg max-w-2xl">See something close to what you want? Send it to us and we'll tell you what it would take. These are sample photos, not our own jobs.</p>
-          <div class="flex flex-wrap gap-x-6 gap-y-1 mt-7 mb-8">
-            ${Object.keys(names).map(c => `<button onclick="setGalleryFilter('${c}')" aria-pressed="${galleryFilter === c}" class="nav-link ${galleryFilter === c ? 'on' : ''}">${names[c]}</button>`).join('')}
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">Ideas for Your Home</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-navy mt-1">Gallery</h1>
+            <p class="text-sm text-slate-600 mt-1">Sample photos to help you choose a look. Tell us which one you like and we will quote for your room.</p>
           </div>
-          <div class="columns-1 sm:columns-2 lg:columns-3 gap-6">
-            ${items.filter(i => galleryFilter === 'All' || i[0] === galleryFilter).map(([cat, img, alt, cap]) => `
-              <figure class="break-inside-avoid mb-8">
-                ${photo(img, alt, '!h-auto')}
-                <figcaption class="mt-2 flex justify-between gap-4"><span class="font-semibold">${cap}</span>
-                <a class="link shrink-0" target="_blank" rel="noopener" href="${wa(`Hello Amar Home Decor, I liked "${cap}" in the room ideas on your website. Can you do something similar?`)}">I want this</a></figcaption>
-              </figure>`).join('')}
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap gap-2">
+            ${cats.map(c => `
+              <button onclick="setGalleryFilter('${c}')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition ${galleryFilter === c ? 'bg-navy text-white shadow-xs' : 'bg-white text-navy border border-linen-deep hover:bg-linen-warm'}">
+                ${c}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Photo Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${visibleItems.map(item => `
+              <div class="group bg-white rounded-3xl p-5 border border-linen-deep shadow-sm space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">${item.cat}</span>
+                    <h2 class="font-display font-bold text-lg text-navy">${item.title}</h2>
+                  </div>
+                </div>
+
+                ${renderPhoto(item.img, item.title, "h-56")}
+
+                <div class="pt-2 flex items-center justify-between">
+                  <span class="text-xs text-slate-500">Like this look?</span>
+                  <button onclick="navigateTo('quote', '${item.key}')" class="text-xs font-bold text-navy hover:text-mustard-dark underline">
+                    Get Similar Quote →
+                  </button>
+                </div>
+              </div>
+            `).join('')}
           </div>
         </div>
-        ${renderVisitBand()}`;
+      `;
     }
 
     function setGalleryFilter(cat) {
@@ -831,26 +1238,28 @@
       const grandTotal = preGst + gstAmt;
 
       return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-16 space-y-8">
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-8">
           <div>
-            <h1 class="font-display text-4xl sm:text-5xl leading-tight text-navy mt-1">Get a rough price, then book a visit</h1>
-            <p class="text-sm text-navy-muted mt-1">Use the calculator for a ballpark figure, or skip it and just send us your details.</p>
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">Instant Estimate &amp; Home Visit Booking</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-navy mt-1">Get a Quote &amp; Schedule Measurement</h1>
+            <p class="text-sm text-slate-600 mt-1">Calculate an indicative estimate using our rate calculator or send your room photo &amp; requirements directly to Amar Home Decor.</p>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <!-- LEFT: PHASE 2 INTERACTIVE QUOTATION CALCULATOR -->
-            <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-linen-deep space-y-5">
+            <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-linen-deep shadow-sm space-y-5">
               <div class="flex items-center justify-between border-b border-linen-warm pb-4">
                 <div>
-                  <h2 class="font-display text-3xl text-navy">Rough price</h2>
+                  <span class="text-xs font-bold uppercase text-mustard-dark">Step 1 • Optional</span>
+                  <h2 class="font-display font-extrabold text-xl text-navy">Online Quotation Calculator</h2>
                 </div>
-                <span class="text-xs bg-linen-warm text-navy font-semibold px-2.5 py-1 rounded-lg">Valid ${appState.settings.quoteValidityDays} Days</span>
+                <span class="text-xs bg-linen-warm text-navy font-semibold px-2.5 py-1 rounded-lg whitespace-nowrap">Valid ${appState.settings.quoteValidityDays} Days</span>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs font-bold text-navy mb-1">Select Service / Product</label>
-                  <select onchange="updateQuoteCalc('service', this.value)" class="w-full rounded-xl border border-linen-deep bg-linen px-3 py-3 text-base font-semibold text-navy">
+                  <select onchange="updateQuoteCalc('service', this.value)" class="w-full rounded-xl border border-linen-deep bg-linen px-3 py-2.5 text-sm font-semibold text-navy">
                     ${Object.entries(appState.rates).map(([k, v]) => `
                       <option value="${k}" ${quoteCalcState.service === k ? 'selected' : ''}>${v.label}</option>
                     `).join('')}
@@ -859,7 +1268,7 @@
 
                 <div>
                   <label class="block text-xs font-bold text-navy mb-1">Material / Fabric Grade</label>
-                  <select onchange="updateQuoteCalc('grade', this.value)" class="w-full rounded-xl border border-linen-deep bg-linen px-3 py-3 text-base font-semibold text-navy">
+                  <select onchange="updateQuoteCalc('grade', this.value)" class="w-full rounded-xl border border-linen-deep bg-linen px-3 py-2.5 text-sm font-semibold text-navy">
                     <option value="standard" ${quoteCalcState.grade === 'standard' ? 'selected' : ''}>Standard Range</option>
                     <option value="premium" ${quoteCalcState.grade === 'premium' ? 'selected' : ''}>Premium Range</option>
                     <option value="luxury" ${quoteCalcState.grade === 'luxury' ? 'selected' : ''}>Luxury / Designer Range</option>
@@ -868,18 +1277,18 @@
 
                 <div>
                   <label class="block text-xs font-bold text-navy mb-1">Quantity (${srv.unit}s / units)</label>
-                  <input type="number" min="1" max="500" value="${quoteCalcState.quantity}" oninput="updateQuoteCalc('quantity', this.value)" class="w-full rounded-xl border border-linen-deep bg-linen px-3 py-3 text-base font-bold text-navy" />
+                  <input type="number" min="1" max="500" value="${quoteCalcState.quantity}" oninput="updateQuoteCalc('quantity', this.value)" class="w-full rounded-xl border border-linen-deep bg-linen px-3 py-2.5 text-sm font-bold text-navy" />
                 </div>
 
                 <div>
-                  <label class="block text-xs font-bold text-navy mb-1">Photo of the window or sofa (optional)</label>
-                  <input type="file" accept="image/*" onchange="handleQuotePhoto(this)" class="w-full text-xs text-navy-muted file:mr-2 file:py-2 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-navy file:text-white hover:file:bg-navy-light" />
+                  <label class="block text-xs font-bold text-navy mb-1">Upload Window / Sofa Photo (Optional)</label>
+                  <input type="file" accept="image/*" onchange="handleQuotePhoto(this)" class="w-full text-xs text-slate-600 file:mr-2 file:py-2 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-navy file:text-white hover:file:bg-navy-light" />
                 </div>
               </div>
 
               <!-- Add-on Charges Checkboxes -->
               <div class="bg-linen p-4 rounded-2xl border border-linen-deep space-y-2">
-                <p class="text-xs font-bold text-navy uppercase">Also include</p>
+                <p class="text-xs font-bold text-navy uppercase">Include Service Charges:</p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-medium text-slate-700">
                   <label class="flex items-center gap-2 cursor-pointer">
                     <input type="checkbox" ${quoteCalcState.includeStitching ? 'checked' : ''} onchange="updateQuoteCalc('includeStitching', this.checked)" class="rounded text-navy" />
@@ -903,7 +1312,7 @@
               <!-- ESTIMATE OUTPUT BOX (Strictly enforces Mandatory Rule) -->
               <div class="navy-weave text-white rounded-2xl p-5 border-2 border-mustard">
                 ${appState.settings.showEstimatedPrices ? `
-                  <div class="space-y-1.5 text-xs text-white border-b border-white/15 pb-3 mb-3">
+                  <div class="space-y-1.5 text-xs text-slate-200 border-b border-white/15 pb-3 mb-3">
                     <div class="flex justify-between"><span>Material Subtotal (${qty} ${srv.unit}):</span><span>₹${baseSubtotal.toLocaleString('en-IN')}</span></div>
                     ${stitching ? `<div class="flex justify-between"><span>Stitching / Fabrication:</span><span>₹${stitching.toLocaleString('en-IN')}</span></div>` : ''}
                     ${fitting ? `<div class="flex justify-between"><span>Fitting / Installation:</span><span>₹${fitting.toLocaleString('en-IN')}</span></div>` : ''}
@@ -912,13 +1321,13 @@
                     <div class="flex justify-between"><span>GST (${appState.settings.gstPercent}%):</span><span>₹${gstAmt.toLocaleString('en-IN')}</span></div>
                   </div>
                   <div class="flex items-baseline justify-between">
-                    <span class="text-sm font-bold text-mustard">Rough total</span>
+                    <span class="text-sm font-bold text-mustard">Indicative Total:</span>
                     <span class="font-display font-extrabold text-2xl sm:text-3xl text-white">₹${grandTotal.toLocaleString('en-IN')}</span>
                   </div>
                 ` : `
                   <div class="py-2 text-center">
                     <p class="font-display font-bold text-base text-mustard">Ask us for a price</p>
-                    <p class="text-xs text-white mt-1">We will give you a price once we know the fabric and the size.</p>
+                    <p class="text-xs text-slate-200 mt-1">Rates are shared by the shop after reviewing your fabric choice and room measurements.</p>
                   </div>
                 `}
 
@@ -926,34 +1335,35 @@
                 <div class="mt-3 bg-mustard text-navy-dark px-3 py-2 rounded-xl text-xs font-extrabold text-center">
                   Estimated price. Final quote after measurement.
                 </div>
-                <p class="text-xs text-white mt-2 text-center">
-                  These are sample rates. The real price depends on your measurements and fabric.
+                <p class="text-xs text-slate-300 mt-2 text-center">
+                  Sample rates. The final price depends on exact measurements and the fabric you choose.
                 </p>
               </div>
             </div>
 
             <!-- RIGHT: PHASE 1 ENQUIRY & MEASUREMENT VISIT BOOKING FORM -->
-            <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-linen-deep">
+            <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-linen-deep shadow-sm">
               <div class="border-b border-linen-warm pb-4 mb-5">
-                <h2 class="font-display text-3xl text-navy">Your details</h2>
+                <span class="text-xs font-bold uppercase text-mustard-dark">Step 2 • Your details</span>
+                <h2 class="font-display font-extrabold text-xl text-navy">Request Quote / Book Measurement Visit</h2>
               </div>
 
               <form onsubmit="submitQuoteForm(event)" class="space-y-4">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label class="block text-xs font-bold text-navy mb-1">Your Full Name *</label>
-                    <input type="text" id="q-name" required placeholder="e.g., Rajesh Kulkarni" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base text-navy focus:outline-none focus:border-mustard" />
+                    <input type="text" id="q-name" required placeholder="e.g., Rajesh Kulkarni" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm text-navy focus:outline-none focus:border-mustard" />
                   </div>
                   <div>
                     <label class="block text-xs font-bold text-navy mb-1">Mobile / WhatsApp Number *</label>
-                    <input type="tel" id="q-mobile" required pattern="[0-9+\\s-]{10,15}" placeholder="e.g., 98191 41144" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base text-navy focus:outline-none focus:border-mustard" />
+                    <input type="tel" id="q-mobile" required pattern="[0-9+\\s-]{10,15}" placeholder="e.g., 98191 41144" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm text-navy focus:outline-none focus:border-mustard" />
                   </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label class="block text-xs font-bold text-navy mb-1">Service Needed *</label>
-                    <select id="q-service" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base font-medium text-navy">
+                    <select id="q-service" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm font-medium text-navy">
                       <option value="Sofas & Cushion Covers" ${quoteCalcState.service === 'sofas' ? 'selected' : ''}>Sofas, Cushion Covers &amp; Cleaning</option>
                       <option value="Curtains & Bamboo Blinds" ${quoteCalcState.service === 'curtains' || quoteCalcState.service === 'blinds' ? 'selected' : ''}>Curtains &amp; Bamboo Blinds</option>
                       <option value="Wallpaper" ${quoteCalcState.service === 'wallpaper' ? 'selected' : ''}>3D / Custom Wallpaper</option>
@@ -963,7 +1373,7 @@
                   </div>
                   <div>
                     <label class="block text-xs font-bold text-navy mb-1">Locality / Building Area *</label>
-                    <input type="text" id="q-area" required placeholder="e.g., Manpada Rd, Palava, Thakurli..." class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base text-navy focus:outline-none focus:border-mustard" />
+                    <input type="text" id="q-area" required placeholder="e.g., Manpada Rd, Palava, Thakurli..." class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm text-navy focus:outline-none focus:border-mustard" />
                   </div>
                 </div>
 
@@ -974,16 +1384,16 @@
                       <input type="checkbox" id="q-book-visit" checked class="rounded text-navy" />
                       <span>Book a ${appState.settings.freeMeasurementVisit ? 'Free ' : ''}Home Measurement Visit</span>
                     </label>
-                    <span class="text-xs font-semibold text-navy-muted">9 AM – 9 PM</span>
+                    <span class="text-xs font-semibold text-slate-500 whitespace-nowrap ml-2">9 AM – 9 PM</span>
                   </div>
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                      <label class="block text-xs font-semibold text-navy-muted mb-1">Preferred Date</label>
-                      <input type="date" id="q-visit-date" class="w-full rounded-xl border border-linen-deep bg-white px-3 py-3 text-base text-navy" />
+                      <label class="block text-xs font-semibold text-slate-600 mb-1">Preferred Date</label>
+                      <input type="date" id="q-visit-date" class="w-full rounded-xl border border-linen-deep bg-white px-3 py-2 text-xs text-navy" />
                     </div>
                     <div>
-                      <label class="block text-xs font-semibold text-navy-muted mb-1">Preferred Time Slot</label>
-                      <select id="q-visit-time" class="w-full rounded-xl border border-linen-deep bg-white px-3 py-3 text-base text-navy">
+                      <label class="block text-xs font-semibold text-slate-600 mb-1">Preferred Time Slot</label>
+                      <select id="q-visit-time" class="w-full rounded-xl border border-linen-deep bg-white px-3 py-2 text-xs text-navy">
                         <option value="Morning (10:00 AM - 1:00 PM)">Morning (10:00 AM – 1:00 PM)</option>
                         <option value="Afternoon (2:00 PM - 5:00 PM)">Afternoon (2:00 PM – 5:00 PM)</option>
                         <option value="Evening (5:30 PM - 8:30 PM)">Evening (5:30 PM – 8:30 PM)</option>
@@ -994,21 +1404,21 @@
 
                 <div>
                   <label class="block text-xs font-bold text-navy mb-1">Dimensions, Room Details or Message</label>
-                  <textarea id="q-message" rows="3" placeholder="Tell us approximate window count, sofa seating (e.g. 3+1+1), or specific fabric colour..." class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base text-navy focus:outline-none focus:border-mustard"></textarea>
+                  <textarea id="q-message" rows="3" placeholder="Tell us approximate window count, sofa seating (e.g. 3+1+1), or specific fabric colour..." class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm text-navy focus:outline-none focus:border-mustard"></textarea>
                 </div>
 
                 <!-- Mandatory Promotional Consent Checkbox -->
-                <label class="flex items-start gap-2.5 text-xs text-navy-muted bg-linen p-3 rounded-xl border border-linen-deep cursor-pointer">
+                <label class="flex items-start gap-2.5 text-xs text-slate-600 bg-linen p-3 rounded-xl border border-linen-deep cursor-pointer">
                   <input type="checkbox" id="q-consent" required class="mt-0.5 rounded text-navy" />
                   <span>I agree to be contacted by Amar Home Decor regarding my quote/measurement request, and I consent to receive occasional festive offers on WhatsApp/SMS.</span>
                 </label>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                  <button type="submit" class="w-full bg-navy hover:bg-navy-light text-white font-extrabold text-sm py-3.5 px-4 rounded-xl transition">
-                    Send request
+                  <button type="submit" class="w-full bg-navy hover:bg-navy-light text-white font-extrabold text-sm py-3.5 px-4 rounded-xl shadow-sm transition">
+                    Save &amp; Submit Request
                   </button>
-                  <button type="button" onclick="sendQuoteToWhatsAppDirect(${grandTotal})" class="w-full bg-white hover:bg-linen-warm text-navy border-2 border-navy font-extrabold text-sm py-3.5 px-4 rounded-xl transition">
-                    Send estimate on WhatsApp
+                  <button type="button" onclick="sendQuoteToWhatsAppDirect(${grandTotal})" class="w-full bg-[#25D366] hover:opacity-95 text-navy-dark font-extrabold text-sm py-3.5 px-4 rounded-xl shadow-sm transition">
+                    Send Directly on WhatsApp
                   </button>
                 </div>
               </form>
@@ -1107,50 +1517,51 @@
     // --- PAGE 9: CONTACT, MAP, DIRECTIONS, HOURS & REFERRAL ---
     function renderContactPage() {
       return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-16 space-y-10">
+        <div class="max-w-7xl mx-auto px-4 pt-8 space-y-10">
           <div>
-            <h1 class="font-display text-4xl sm:text-5xl leading-tight text-navy mt-1">Come to the shop</h1>
-            <p class="text-sm text-navy-muted mt-1">We're on Manpada Road, opposite Kasturi Plaza. Open every day, 9 am to 9 pm.</p>
+            <span class="text-xs font-bold uppercase tracking-wider text-mustard-dark">Visit Our Showroom or Reach Out</span>
+            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-navy mt-1">Contact Amar Home Decor — Dombivli East</h1>
+            <p class="text-sm text-slate-600 mt-1">Located conveniently on Manpada Road, opposite Kasturi Plaza. Open all 7 days from 9:00 AM to 9:00 PM.</p>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <!-- Contact Details & Map -->
             <div class="lg:col-span-6 space-y-6">
-              <div class="bg-white rounded-3xl p-6 border border-linen-deep space-y-4">
+              <div class="bg-white rounded-3xl p-6 border border-linen-deep shadow-xs space-y-4">
                 <div class="flex items-start gap-3.5">
-                  
+                  <div class="w-10 h-10 rounded-xl bg-navy text-mustard flex items-center justify-center shrink-0 font-bold"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
                   <div>
-                    <h2 class="font-display text-2xl text-navy">Address</h2>
+                    <h2 class="font-display font-bold text-base text-navy">Showroom Address</h2>
                     <p class="text-sm text-slate-700 mt-0.5 leading-relaxed">${STORE_CONFIG.address}</p>
                     <a href="https://maps.google.com/?q=Amar+Home+Decor+Manpada+Road+Dombivli+East+421201" target="_blank" rel="noopener" class="inline-block mt-2 text-xs font-bold text-navy underline hover:text-mustard-dark">
-                      Get directions
+                      Get Directions on Google Maps ↗
                     </a>
                   </div>
                 </div>
 
                 <div class="flex items-start gap-3.5 pt-3 border-t border-linen-warm">
-                  
+                  <div class="w-10 h-10 rounded-xl bg-navy text-mustard flex items-center justify-center shrink-0 font-bold"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
                   <div>
-                    <h2 class="font-display text-2xl text-navy">Phone &amp; WhatsApp</h2>
+                    <h2 class="font-display font-bold text-base text-navy">Phone &amp; WhatsApp</h2>
                     <p class="text-sm text-slate-700 mt-0.5">${STORE_CONFIG.phoneDisplay} (Available on Calls &amp; WhatsApp)</p>
                     <div class="flex flex-wrap gap-2 mt-2">
                       <a href="tel:+919819141144" class="px-3.5 py-2 rounded-xl bg-navy text-white text-xs font-bold">Call Now</a>
-                      <a href="https://wa.me/${STORE_CONFIG.phoneRaw}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-white text-navy border-2 border-navy text-xs font-bold">WhatsApp Chat</a>
+                      <a href="https://wa.me/${STORE_CONFIG.phoneRaw}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-[#25D366] text-navy-dark text-xs font-bold">WhatsApp Chat</a>
                     </div>
                   </div>
                 </div>
 
                 <div class="flex items-start gap-3.5 pt-3 border-t border-linen-warm">
-                  
+                  <div class="w-10 h-10 rounded-xl bg-navy text-mustard flex items-center justify-center shrink-0 font-bold"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
                   <div>
-                    <h2 class="font-display text-2xl text-navy">Opening Hours</h2>
+                    <h2 class="font-display font-bold text-base text-navy">Opening Hours</h2>
                     <p class="text-sm text-slate-700 mt-0.5">${STORE_CONFIG.hours}</p>
                   </div>
                 </div>
               </div>
 
               <!-- Google Map Embed -->
-              <div class="bg-white rounded-3xl overflow-hidden border border-linen-deep">
+              <div class="bg-white rounded-3xl overflow-hidden border border-linen-deep shadow-xs">
                 <iframe
                   title="Amar Home Decor Location Map - Manpada Road Dombivli East"
                   src="https://www.google.com/maps?q=Manpada+Road+Kasturi+Plaza+Dombivli+East+421201&output=embed"
@@ -1161,42 +1572,43 @@
               </div>
 
               <!-- Referral Rewards Info Card (Phase 2) -->
-              <div class="bg-linen-warm rounded-3xl p-5 flex items-center justify-between gap-4">
+              <div class="bg-linen-warm stitched-border rounded-3xl p-5 flex items-center justify-between gap-4">
                 <div>
-                  <h3 class="font-display text-2xl text-navy">Know someone doing up their home?</h3>
-                  <p class="text-xs text-navy-muted mt-1">Send them our way, and ask at the shop about our referral reward.</p>
+                  <span class="text-xs font-bold uppercase text-mustard-dark">Community Referral Program</span>
+                  <h3 class="font-display font-bold text-base text-navy">Refer a Neighbor or Family Member</h3>
+                  <p class="text-xs text-slate-600 mt-1">Happy with your sofas or curtains? Refer friends in Dombivli or Kalyan and ask at the showroom about our referral appreciation reward.</p>
                 </div>
-                
+                <a href="https://www.google.com/search?q=Amar+Home+Decor+Manpada+Road+Dombivli+East" target="_blank" rel="noopener" class="shrink-0 px-3.5 py-2.5 rounded-xl bg-navy text-mustard font-bold text-xs whitespace-nowrap">Google reviews</a>
               </div>
             </div>
 
             <!-- Contact Form -->
-            <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-linen-deep">
-              <h2 class="font-display text-3xl text-navy mb-1">Write to us</h2>
-              <p class="text-xs text-navy-muted mb-5">This opens WhatsApp with your message ready to send.</p>
+            <div class="lg:col-span-6 self-start bg-white rounded-3xl p-6 sm:p-8 border border-linen-deep shadow-sm">
+              <h2 class="font-display font-extrabold text-xl text-navy mb-1">Send Us a Message</h2>
+              <p class="text-xs text-slate-500 mb-5">Have a question about fabric availability, sofa cleaning, or store timings? Write to us below.</p>
 
               <form onsubmit="submitContactForm(event)" class="space-y-4">
                 <div>
                   <label class="block text-xs font-bold text-navy mb-1">Full Name *</label>
-                  <input type="text" id="c-name" required placeholder="Your Name" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base text-navy" />
+                  <input type="text" id="c-name" required placeholder="Your Name" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm text-navy" />
                 </div>
                 <div>
                   <label class="block text-xs font-bold text-navy mb-1">Mobile Number *</label>
-                  <input type="tel" id="c-mobile" required placeholder="+91 98XXX XXXXX" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base text-navy" />
+                  <input type="tel" id="c-mobile" required placeholder="+91 98XXX XXXXX" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm text-navy" />
                 </div>
                 <div>
                   <label class="block text-xs font-bold text-navy mb-1">Message *</label>
-                  <textarea id="c-msg" rows="4" required placeholder="What are you looking for?" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-3 text-base text-navy"></textarea>
+                  <textarea id="c-msg" rows="4" required placeholder="How can Amar Home Decor help you?" class="w-full rounded-xl border border-linen-deep bg-linen px-3.5 py-2.5 text-sm text-navy"></textarea>
                 </div>
 
                 <!-- Promotional Consent Checkbox -->
-                <label class="flex items-start gap-2.5 text-xs text-navy-muted bg-linen p-3 rounded-xl border border-linen-deep cursor-pointer">
+                <label class="flex items-start gap-2.5 text-xs text-slate-600 bg-linen p-3 rounded-xl border border-linen-deep cursor-pointer">
                   <input type="checkbox" id="c-consent" required class="mt-0.5 rounded text-navy" />
                   <span>I consent to Amar Home Decor contacting me regarding this enquiry and sending occasional promotional updates via WhatsApp/SMS.</span>
                 </label>
 
                 <button type="submit" class="w-full bg-navy hover:bg-navy-light text-white font-extrabold text-sm py-3.5 rounded-xl transition">
-                  Continue on WhatsApp
+                  Send Enquiry &amp; Open WhatsApp
                 </button>
               </form>
             </div>
@@ -1461,7 +1873,7 @@
         room: document.getElementById('new-cat-room').value.trim(),
         code: document.getElementById('new-cat-code').value.trim(),
         swatch: "#D99B26",
-        note: "Sample at the shop"
+        note: "Added via Owner Admin Panel • Sample available in store"
       });
       saveState();
       renderAdminBody();
